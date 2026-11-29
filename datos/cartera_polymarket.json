@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 437.152742,
+  "efectivo": 398.491492,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.869,
+      "precio_actual": 0.873,
       "precio_max": 0.885,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -45,7 +45,7 @@
       "cantidad": 56.67386731193195,
       "precio_entrada": 0.771,
       "costo": 43.69555169749953,
-      "precio_actual": 0.8109999999999999,
+      "precio_actual": 0.8,
       "precio_max": 0.843,
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
@@ -69,7 +69,7 @@
       "cantidad": 56.57049346887656,
       "precio_entrada": 0.79,
       "costo": 44.69068984041249,
-      "precio_actual": 0.84,
+      "precio_actual": 0.83,
       "precio_max": 0.86,
       "fecha_entrada": "2026-11-28 19:16 UTC",
       "tema": null
@@ -81,21 +81,21 @@
       "cantidad": 80.61276956587514,
       "precio_entrada": 0.56,
       "costo": 45.14315095689008,
-      "precio_actual": 0.56,
+      "precio_actual": 0.5800000000000001,
       "precio_max": 0.5800000000000001,
       "fecha_entrada": "2026-11-29 05:24 UTC",
       "tema": null
     },
-    "6454821": {
-      "id": "6454821",
-      "nombre": "Will George Russell win the 2026 F1 Qatar Grand Prix?",
+    "2750302": {
+      "id": "2750302",
+      "nombre": "Will Benjamin Netanyahu be the next leader out before 2027?",
       "lado": "YES",
-      "cantidad": 103.95854624652063,
-      "precio_entrada": 0.42,
-      "costo": 43.66258942353866,
-      "precio_actual": 0.42,
-      "precio_max": 0.42,
-      "fecha_entrada": "2026-11-29 15:03 UTC",
+      "cantidad": 54.1247377842143,
+      "precio_entrada": 0.77,
+      "costo": 41.67604809384501,
+      "precio_actual": 0.77,
+      "precio_max": 0.77,
+      "fecha_entrada": "2026-11-29 17:08 UTC",
       "tema": null
     }
   },
@@ -148,12 +148,12 @@
     "4383153": "2026-11-27T01:43:55.479500+00:00",
     "6440153": "2026-11-27T07:43:30.314197+00:00",
     "690683": "2026-11-28T07:37:21.859981+00:00",
-    "2750302": "2026-11-28T17:07:47.622528+00:00",
     "2750319": "2026-11-28T19:16:27.268801+00:00",
     "5784291": "2026-11-29T05:24:24.899152+00:00",
     "4713962": "2026-11-29T13:24:49.237793+00:00",
     "tema:Guerra": "2026-11-29T13:24:45.625256+00:00",
-    "4412321": "2026-11-29T15:03:37.032324+00:00"
+    "4412321": "2026-11-29T15:03:37.032324+00:00",
+    "6454821": "2026-11-29T17:08:10.443730+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
