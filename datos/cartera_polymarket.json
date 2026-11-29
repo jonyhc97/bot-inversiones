@@ -21,8 +21,8 @@
       "cantidad": 55.31858888339151,
       "precio_entrada": 0.8200000000000001,
       "costo": 45.36124288438104,
-      "precio_actual": 0.995,
-      "precio_max": 0.995,
+      "precio_actual": 0.996,
+      "precio_max": 0.996,
       "fecha_entrada": "2026-11-20 11:18 UTC",
       "tema": null
     },
@@ -57,7 +57,7 @@
       "cantidad": 56.67386731193195,
       "precio_entrada": 0.771,
       "costo": 43.69555169749953,
-      "precio_actual": 0.84,
+      "precio_actual": 0.8240000000000001,
       "precio_max": 0.843,
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
@@ -81,7 +81,7 @@
       "cantidad": 163.95595176705228,
       "precio_entrada": 0.275,
       "costo": 45.08788673593938,
-      "precio_actual": 0.251,
+      "precio_actual": 0.25,
       "precio_max": 0.275,
       "fecha_entrada": "2026-11-28 17:07 UTC",
       "tema": "Guerra"
