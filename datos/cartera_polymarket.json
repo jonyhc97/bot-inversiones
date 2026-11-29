@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 456.163159,
+  "efectivo": 465.967593,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -21,21 +21,9 @@
       "cantidad": 55.31858888339151,
       "precio_entrada": 0.8200000000000001,
       "costo": 45.36124288438104,
-      "precio_actual": 0.996,
+      "precio_actual": 0.991,
       "precio_max": 0.996,
       "fecha_entrada": "2026-11-20 11:18 UTC",
-      "tema": null
-    },
-    "5784291": {
-      "id": "5784291",
-      "nombre": "Next White House Press Secretary announced by December 31, 2026?",
-      "lado": "NO",
-      "cantidad": 93.13149939712734,
-      "precio_entrada": 0.47,
-      "costo": 43.77180471664985,
-      "precio_actual": 0.56,
-      "precio_max": 0.56,
-      "fecha_entrada": "2026-11-25 21:16 UTC",
       "tema": null
     },
     "6999516": {
@@ -57,7 +45,7 @@
       "cantidad": 56.67386731193195,
       "precio_entrada": 0.771,
       "costo": 43.69555169749953,
-      "precio_actual": 0.8240000000000001,
+      "precio_actual": 0.839,
       "precio_max": 0.843,
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
@@ -81,7 +69,7 @@
       "cantidad": 163.95595176705228,
       "precio_entrada": 0.275,
       "costo": 45.08788673593938,
-      "precio_actual": 0.25,
+      "precio_actual": 0.265,
       "precio_max": 0.275,
       "fecha_entrada": "2026-11-28 17:07 UTC",
       "tema": "Guerra"
@@ -93,9 +81,21 @@
       "cantidad": 56.57049346887656,
       "precio_entrada": 0.79,
       "costo": 44.69068984041249,
-      "precio_actual": 0.83,
-      "precio_max": 0.83,
+      "precio_actual": 0.84,
+      "precio_max": 0.84,
       "fecha_entrada": "2026-11-28 19:16 UTC",
+      "tema": null
+    },
+    "4418549": {
+      "id": "4418549",
+      "nombre": "Will AI solve the Riemann Hypothesis in 2026?",
+      "lado": "NO",
+      "cantidad": 80.61276956587514,
+      "precio_entrada": 0.56,
+      "costo": 45.14315095689008,
+      "precio_actual": 0.56,
+      "precio_max": 0.56,
+      "fecha_entrada": "2026-11-29 05:24 UTC",
       "tema": null
     }
   },
@@ -147,11 +147,11 @@
     "6976265": "2026-11-26T07:45:03.011709+00:00",
     "4412321": "2026-11-27T01:43:55.386957+00:00",
     "4383153": "2026-11-27T01:43:55.479500+00:00",
-    "4418549": "2026-11-27T01:43:55.479633+00:00",
     "6440153": "2026-11-27T07:43:30.314197+00:00",
     "690683": "2026-11-28T07:37:21.859981+00:00",
     "2750302": "2026-11-28T17:07:47.622528+00:00",
-    "2750319": "2026-11-28T19:16:27.268801+00:00"
+    "2750319": "2026-11-28T19:16:27.268801+00:00",
+    "5784291": "2026-11-29T05:24:24.899152+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
