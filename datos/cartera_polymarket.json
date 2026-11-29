@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 465.967593,
+  "efectivo": 448.531389,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -21,7 +21,7 @@
       "cantidad": 55.31858888339151,
       "precio_entrada": 0.8200000000000001,
       "costo": 45.36124288438104,
-      "precio_actual": 0.988,
+      "precio_actual": 0.989,
       "precio_max": 0.996,
       "fecha_entrada": "2026-11-20 11:18 UTC",
       "tema": null
@@ -45,7 +45,7 @@
       "cantidad": 56.67386731193195,
       "precio_entrada": 0.771,
       "costo": 43.69555169749953,
-      "precio_actual": 0.8260000000000001,
+      "precio_actual": 0.8069999999999999,
       "precio_max": 0.843,
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
@@ -62,18 +62,6 @@
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
     },
-    "4713962": {
-      "id": "4713962",
-      "nombre": "Russia military action against an EU country by December 31, 2026?",
-      "lado": "YES",
-      "cantidad": 163.95595176705228,
-      "precio_entrada": 0.275,
-      "costo": 45.08788673593938,
-      "precio_actual": 0.24,
-      "precio_max": 0.276,
-      "fecha_entrada": "2026-11-28 17:07 UTC",
-      "tema": "Guerra"
-    },
     "567688": {
       "id": "567688",
       "nombre": "Netanyahu out by end of 2026?",
@@ -81,7 +69,7 @@
       "cantidad": 56.57049346887656,
       "precio_entrada": 0.79,
       "costo": 44.69068984041249,
-      "precio_actual": 0.81,
+      "precio_actual": 0.84,
       "precio_max": 0.86,
       "fecha_entrada": "2026-11-28 19:16 UTC",
       "tema": null
@@ -93,9 +81,21 @@
       "cantidad": 80.61276956587514,
       "precio_entrada": 0.56,
       "costo": 45.14315095689008,
-      "precio_actual": 0.5700000000000001,
+      "precio_actual": 0.5800000000000001,
       "precio_max": 0.5800000000000001,
       "fecha_entrada": "2026-11-29 05:24 UTC",
+      "tema": null
+    },
+    "4412321": {
+      "id": "4412321",
+      "nombre": "Will AI solve 0 more Millennium Prize Problems in 2026?",
+      "lado": "YES",
+      "cantidad": 87.253898680307,
+      "precio_entrada": 0.508,
+      "costo": 44.32498052959596,
+      "precio_actual": 0.508,
+      "precio_max": 0.508,
+      "fecha_entrada": "2026-11-29 13:24 UTC",
       "tema": null
     }
   },
@@ -145,13 +145,14 @@
     "6831496": "2026-11-26T05:28:35.961102+00:00",
     "tema:Medio Oriente": "2026-11-26T05:28:32.173161+00:00",
     "6976265": "2026-11-26T07:45:03.011709+00:00",
-    "4412321": "2026-11-27T01:43:55.386957+00:00",
     "4383153": "2026-11-27T01:43:55.479500+00:00",
     "6440153": "2026-11-27T07:43:30.314197+00:00",
     "690683": "2026-11-28T07:37:21.859981+00:00",
     "2750302": "2026-11-28T17:07:47.622528+00:00",
     "2750319": "2026-11-28T19:16:27.268801+00:00",
-    "5784291": "2026-11-29T05:24:24.899152+00:00"
+    "5784291": "2026-11-29T05:24:24.899152+00:00",
+    "4713962": "2026-11-29T13:24:49.237793+00:00",
+    "tema:Guerra": "2026-11-29T13:24:45.625256+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
