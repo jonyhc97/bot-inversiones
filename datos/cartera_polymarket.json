@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 379.833887,
+  "efectivo": 382.610758,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -45,7 +45,7 @@
       "cantidad": 56.67386731193195,
       "precio_entrada": 0.771,
       "costo": 43.69555169749953,
-      "precio_actual": 0.8089999999999999,
+      "precio_actual": 0.8220000000000001,
       "precio_max": 0.843,
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
@@ -62,30 +62,6 @@
       "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
     },
-    "567688": {
-      "id": "567688",
-      "nombre": "Netanyahu out by end of 2026?",
-      "lado": "YES",
-      "cantidad": 56.57049346887656,
-      "precio_entrada": 0.79,
-      "costo": 44.69068984041249,
-      "precio_actual": 0.84,
-      "precio_max": 0.87,
-      "fecha_entrada": "2026-11-28 19:16 UTC",
-      "tema": null
-    },
-    "2750302": {
-      "id": "2750302",
-      "nombre": "Will Benjamin Netanyahu be the next leader out before 2027?",
-      "lado": "YES",
-      "cantidad": 54.1247377842143,
-      "precio_entrada": 0.77,
-      "costo": 41.67604809384501,
-      "precio_actual": 0.76,
-      "precio_max": 0.83,
-      "fecha_entrada": "2026-11-29 17:08 UTC",
-      "tema": null
-    },
     "2243499": {
       "id": "2243499",
       "nombre": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
@@ -93,10 +69,34 @@
       "cantidad": 45.935287590259556,
       "precio_entrada": 0.88,
       "costo": 40.423053079428406,
-      "precio_actual": 0.88,
+      "precio_actual": 0.87,
       "precio_max": 0.88,
       "fecha_entrada": "2026-11-29 23:05 UTC",
       "tema": "Deportes"
+    },
+    "7276619": {
+      "id": "7276619",
+      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+      "lado": "YES",
+      "cantidad": 47.245838244991866,
+      "precio_entrada": 0.85,
+      "costo": 40.158962508243086,
+      "precio_actual": 0.85,
+      "precio_max": 0.85,
+      "fecha_entrada": "2026-11-30 01:45 UTC",
+      "tema": null
+    },
+    "7276617": {
+      "id": "7276617",
+      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+      "lado": "YES",
+      "cantidad": 62.748378919129834,
+      "precio_entrada": 0.64,
+      "costo": 40.15896250824309,
+      "precio_actual": 0.64,
+      "precio_max": 0.64,
+      "fecha_entrada": "2026-11-30 01:45 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -154,7 +154,9 @@
     "tema:Guerra": "2026-11-29T13:24:45.625256+00:00",
     "4412321": "2026-11-29T15:03:37.032324+00:00",
     "6454821": "2026-11-29T17:08:10.443730+00:00",
-    "4418549": "2026-11-29T23:05:33.747274+00:00"
+    "4418549": "2026-11-29T23:05:33.747274+00:00",
+    "567688": "2026-11-30T01:45:22.667684+00:00",
+    "2750302": "2026-11-30T01:45:22.801635+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
