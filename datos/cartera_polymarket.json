@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 394.196052,
+  "efectivo": 392.614194,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.866,
+      "precio_actual": 0.87,
       "precio_max": 0.885,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -50,30 +50,6 @@
       "fecha_entrada": "2026-11-29 23:05 UTC",
       "tema": "Deportes"
     },
-    "7276619": {
-      "id": "7276619",
-      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-      "lado": "YES",
-      "cantidad": 47.245838244991866,
-      "precio_entrada": 0.85,
-      "costo": 40.158962508243086,
-      "precio_actual": 0.85,
-      "precio_max": 0.89,
-      "fecha_entrada": "2026-11-30 01:45 UTC",
-      "tema": null
-    },
-    "7276617": {
-      "id": "7276617",
-      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "lado": "YES",
-      "cantidad": 62.748378919129834,
-      "precio_entrada": 0.64,
-      "costo": 40.15896250824309,
-      "precio_actual": 0.62,
-      "precio_max": 0.64,
-      "fecha_entrada": "2026-11-30 01:45 UTC",
-      "tema": null
-    },
     "7277466": {
       "id": "7277466",
       "nombre": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
@@ -93,10 +69,34 @@
       "cantidad": 85.9670465888283,
       "precio_entrada": 0.45999999999999996,
       "costo": 39.54484143086101,
-      "precio_actual": 0.45999999999999996,
-      "precio_max": 0.45999999999999996,
+      "precio_actual": 0.52,
+      "precio_max": 0.52,
       "fecha_entrada": "2026-12-01 02:19 UTC",
       "tema": null
+    },
+    "5784291": {
+      "id": "5784291",
+      "nombre": "Next White House Press Secretary announced by December 31, 2026?",
+      "lado": "NO",
+      "cantidad": 60.26126791438308,
+      "precio_entrada": 0.6599999999999999,
+      "costo": 39.77243682349283,
+      "precio_actual": 0.6599999999999999,
+      "precio_max": 0.6599999999999999,
+      "fecha_entrada": "2026-12-01 06:39 UTC",
+      "tema": null
+    },
+    "6299700": {
+      "id": "6299700",
+      "nombre": "Next Israeli government formed by February 28, 2027?",
+      "lado": "YES",
+      "cantidad": 44.68813126235149,
+      "precio_entrada": 0.89,
+      "costo": 39.772436823492825,
+      "precio_actual": 0.89,
+      "precio_max": 0.89,
+      "fecha_entrada": "2026-12-01 06:39 UTC",
+      "tema": "Medio Oriente"
     }
   },
   "vendidos": {
@@ -142,12 +142,10 @@
     "tema:Tasas Fed": "2026-11-25T21:16:42.866827+00:00",
     "7104785": "2026-11-25T21:16:45.975172+00:00",
     "6831496": "2026-11-26T05:28:35.961102+00:00",
-    "tema:Medio Oriente": "2026-11-26T05:28:32.173161+00:00",
     "6976265": "2026-11-26T07:45:03.011709+00:00",
     "6440153": "2026-11-27T07:43:30.314197+00:00",
     "690683": "2026-11-28T07:37:21.859981+00:00",
     "2750319": "2026-11-28T19:16:27.268801+00:00",
-    "5784291": "2026-11-29T05:24:24.899152+00:00",
     "4713962": "2026-11-29T13:24:49.237793+00:00",
     "tema:Guerra": "2026-11-29T13:24:45.625256+00:00",
     "4412321": "2026-11-29T15:03:37.032324+00:00",
@@ -157,7 +155,9 @@
     "6600819": "2026-11-30T05:35:58.876435+00:00",
     "7023983": "2026-11-30T05:35:58.893187+00:00",
     "4383153": "2026-11-30T23:26:50.513780+00:00",
-    "2299955": "2026-12-01T02:19:24.055117+00:00"
+    "2299955": "2026-12-01T02:19:24.055117+00:00",
+    "7276619": "2026-12-01T06:39:43.335526+00:00",
+    "7276617": "2026-12-01T06:39:43.335702+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
