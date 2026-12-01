@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 392.614194,
+  "efectivo": 390.213557,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.9299999999999999,
+      "precio_actual": 0.921,
       "precio_max": 0.9299999999999999,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -21,21 +21,9 @@
       "cantidad": 66.98393236416811,
       "precio_entrada": 0.66,
       "costo": 44.20939536035095,
-      "precio_actual": 0.71,
+      "precio_actual": 0.7,
       "precio_max": 0.71,
       "fecha_entrada": "2026-11-26 19:24 UTC",
-      "tema": null
-    },
-    "6975336": {
-      "id": "6975336",
-      "nombre": "Kimberly Powell announced resignation or removal by December 31, 2026?",
-      "lado": "NO",
-      "cantidad": 50.8087810436041,
-      "precio_entrada": 0.86,
-      "costo": 43.695551697499525,
-      "precio_actual": 0.88,
-      "precio_max": 0.88,
-      "fecha_entrada": "2026-11-27 01:43 UTC",
       "tema": null
     },
     "2243499": {
@@ -45,7 +33,7 @@
       "cantidad": 45.935287590259556,
       "precio_entrada": 0.88,
       "costo": 40.423053079428406,
-      "precio_actual": 0.94,
+      "precio_actual": 0.95,
       "precio_max": 0.95,
       "fecha_entrada": "2026-11-29 23:05 UTC",
       "tema": "Deportes"
@@ -69,7 +57,7 @@
       "cantidad": 85.9670465888283,
       "precio_entrada": 0.45999999999999996,
       "costo": 39.54484143086101,
-      "precio_actual": 0.54,
+      "precio_actual": 0.55,
       "precio_max": 0.55,
       "fecha_entrada": "2026-12-01 02:19 UTC",
       "tema": null
@@ -97,6 +85,18 @@
       "precio_max": 0.9,
       "fecha_entrada": "2026-12-01 06:39 UTC",
       "tema": "Medio Oriente"
+    },
+    "567688": {
+      "id": "567688",
+      "nombre": "Netanyahu out by end of 2026?",
+      "lado": "YES",
+      "cantidad": 47.057805680610386,
+      "precio_entrada": 0.85,
+      "costo": 39.99913482851883,
+      "precio_actual": 0.85,
+      "precio_max": 0.85,
+      "fecha_entrada": "2026-12-01 23:58 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -150,14 +150,14 @@
     "tema:Guerra": "2026-11-29T13:24:45.625256+00:00",
     "4412321": "2026-11-29T15:03:37.032324+00:00",
     "6454821": "2026-11-29T17:08:10.443730+00:00",
-    "567688": "2026-11-30T01:45:22.667684+00:00",
     "2750302": "2026-11-30T01:45:22.801635+00:00",
     "6600819": "2026-11-30T05:35:58.876435+00:00",
     "7023983": "2026-11-30T05:35:58.893187+00:00",
     "4383153": "2026-11-30T23:26:50.513780+00:00",
     "2299955": "2026-12-01T02:19:24.055117+00:00",
     "7276619": "2026-12-01T06:39:43.335526+00:00",
-    "7276617": "2026-12-01T06:39:43.335702+00:00"
+    "7276617": "2026-12-01T06:39:43.335702+00:00",
+    "6975336": "2026-12-01T23:58:46.450203+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
