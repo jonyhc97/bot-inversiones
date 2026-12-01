@@ -1,7 +1,19 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 946.382937,
-  "posiciones": {},
+  "efectivo": 18.927659,
+  "posiciones": {
+    "SPY": {
+      "id": "SPY",
+      "nombre": "SPY",
+      "lado": "COMPRA",
+      "cantidad": 1.2547279480795628,
+      "precio_entrada": 739.168422668457,
+      "costo": 927.45527826,
+      "precio_actual": 739.168422668457,
+      "precio_max": 739.168422668457,
+      "fecha_entrada": "2026-12-01 18:16 UTC"
+    }
+  },
   "vendidos": {
     "V": "2026-11-15T07:01:41.278565+00:00",
     "AAPL": "2026-11-15T07:01:41.514224+00:00",
