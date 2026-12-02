@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.92,
+      "precio_actual": 0.922,
       "precio_max": 0.9299999999999999,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -21,7 +21,7 @@
       "cantidad": 45.935287590259556,
       "precio_entrada": 0.88,
       "costo": 40.423053079428406,
-      "precio_actual": 0.95,
+      "precio_actual": 0.94,
       "precio_max": 0.95,
       "fecha_entrada": "2026-11-29 23:05 UTC",
       "tema": "Deportes"
@@ -45,7 +45,7 @@
       "cantidad": 60.26126791438308,
       "precio_entrada": 0.6599999999999999,
       "costo": 39.77243682349283,
-      "precio_actual": 0.75,
+      "precio_actual": 0.74,
       "precio_max": 0.75,
       "fecha_entrada": "2026-12-01 06:39 UTC",
       "tema": null
@@ -69,7 +69,7 @@
       "cantidad": 47.057805680610386,
       "precio_entrada": 0.85,
       "costo": 39.99913482851883,
-      "precio_actual": 0.83,
+      "precio_actual": 0.85,
       "precio_max": 0.85,
       "fecha_entrada": "2026-12-01 23:58 UTC",
       "tema": null
@@ -81,7 +81,7 @@
       "cantidad": 63.39728187320269,
       "precio_entrada": 0.62,
       "costo": 39.306314761385664,
-      "precio_actual": 0.54,
+      "precio_actual": 0.61,
       "precio_max": 0.62,
       "fecha_entrada": "2026-12-02 10:48 UTC",
       "tema": null
@@ -93,7 +93,7 @@
       "cantidad": 61.05918526335634,
       "precio_entrada": 0.64,
       "costo": 39.07787856854806,
-      "precio_actual": 0.64,
+      "precio_actual": 0.61,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-02 14:38 UTC",
       "tema": "Tasas Fed"
