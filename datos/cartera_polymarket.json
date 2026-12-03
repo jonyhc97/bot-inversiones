@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 411.839306,
+  "efectivo": 407.236051,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -45,8 +45,8 @@
       "cantidad": 60.26126791438308,
       "precio_entrada": 0.6599999999999999,
       "costo": 39.77243682349283,
-      "precio_actual": 0.76,
-      "precio_max": 0.76,
+      "precio_actual": 0.77,
+      "precio_max": 0.77,
       "fecha_entrada": "2026-12-01 06:39 UTC",
       "tema": null
     },
@@ -57,22 +57,10 @@
       "cantidad": 58.326627899482475,
       "precio_entrada": 0.6699999999999999,
       "costo": 39.07884069265325,
-      "precio_actual": 0.64,
+      "precio_actual": 0.63,
       "precio_max": 0.6699999999999999,
       "fecha_entrada": "2026-12-02 20:22 UTC",
       "tema": "Tasas Fed"
-    },
-    "6439064": {
-      "id": "6439064",
-      "nombre": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "lado": "YES",
-      "cantidad": 44.60034086791162,
-      "precio_entrada": 0.87,
-      "costo": 38.80229655508311,
-      "precio_actual": 0.77,
-      "precio_max": 0.87,
-      "fecha_entrada": "2026-12-03 00:15 UTC",
-      "tema": null
     },
     "1339767": {
       "id": "1339767",
@@ -81,7 +69,7 @@
       "cantidad": 63.33037449579896,
       "precio_entrada": 0.626,
       "costo": 39.64481443437015,
-      "precio_actual": 0.763,
+      "precio_actual": 0.631,
       "precio_max": 0.763,
       "fecha_entrada": "2026-12-03 14:43 UTC",
       "tema": "Cripto"
@@ -93,9 +81,21 @@
       "cantidad": 65.75022767839147,
       "precio_entrada": 0.62,
       "costo": 40.76514116060271,
-      "precio_actual": 0.62,
+      "precio_actual": 0.58,
       "precio_max": 0.62,
       "fecha_entrada": "2026-12-03 18:17 UTC",
+      "tema": null
+    },
+    "2750302": {
+      "id": "2750302",
+      "nombre": "Will Benjamin Netanyahu be the next leader out before 2027?",
+      "lado": "YES",
+      "cantidad": 48.53437113666106,
+      "precio_entrada": 0.83,
+      "costo": 40.283528043428674,
+      "precio_actual": 0.83,
+      "precio_max": 0.83,
+      "fecha_entrada": "2026-12-03 22:07 UTC",
       "tema": null
     }
   },
@@ -148,7 +148,6 @@
     "tema:Guerra": "2026-11-29T13:24:45.625256+00:00",
     "4412321": "2026-11-29T15:03:37.032324+00:00",
     "6454821": "2026-11-29T17:08:10.443730+00:00",
-    "2750302": "2026-11-30T01:45:22.801635+00:00",
     "6600819": "2026-11-30T05:35:58.876435+00:00",
     "7023983": "2026-11-30T05:35:58.893187+00:00",
     "4383153": "2026-11-30T23:26:50.513780+00:00",
@@ -163,7 +162,8 @@
     "7185150": "2026-12-03T14:43:27.714342+00:00",
     "3215013": "2026-12-03T14:43:27.714503+00:00",
     "tema:Tasas Fed": "2026-12-03T14:43:24.237253+00:00",
-    "701502": "2026-12-03T18:17:52.873262+00:00"
+    "701502": "2026-12-03T18:17:52.873262+00:00",
+    "6439064": "2026-12-03T22:07:07.833624+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
