@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 407.236051,
+  "efectivo": 406.402771,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.9319999999999999,
+      "precio_actual": 0.933,
       "precio_max": 0.935,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -21,7 +21,7 @@
       "cantidad": 45.935287590259556,
       "precio_entrada": 0.88,
       "costo": 40.423053079428406,
-      "precio_actual": 0.962,
+      "precio_actual": 0.966,
       "precio_max": 0.967,
       "fecha_entrada": "2026-11-29 23:05 UTC",
       "tema": "Deportes"
@@ -33,7 +33,7 @@
       "cantidad": 71.98072461656848,
       "precio_entrada": 0.56,
       "costo": 40.30920578527835,
-      "precio_actual": 0.53,
+      "precio_actual": 0.56,
       "precio_max": 0.56,
       "fecha_entrada": "2026-11-30 05:35 UTC",
       "tema": null
@@ -50,42 +50,6 @@
       "fecha_entrada": "2026-12-01 06:39 UTC",
       "tema": null
     },
-    "3215012": {
-      "id": "3215012",
-      "nombre": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "lado": "NO",
-      "cantidad": 58.326627899482475,
-      "precio_entrada": 0.6699999999999999,
-      "costo": 39.07884069265325,
-      "precio_actual": 0.64,
-      "precio_max": 0.6699999999999999,
-      "fecha_entrada": "2026-12-02 20:22 UTC",
-      "tema": "Tasas Fed"
-    },
-    "1339767": {
-      "id": "1339767",
-      "nombre": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-      "lado": "YES",
-      "cantidad": 63.33037449579896,
-      "precio_entrada": 0.626,
-      "costo": 39.64481443437015,
-      "precio_actual": 0.764,
-      "precio_max": 0.764,
-      "fecha_entrada": "2026-12-03 14:43 UTC",
-      "tema": "Cripto"
-    },
-    "2299955": {
-      "id": "2299955",
-      "nombre": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
-      "lado": "YES",
-      "cantidad": 65.75022767839147,
-      "precio_entrada": 0.62,
-      "costo": 40.76514116060271,
-      "precio_actual": 0.66,
-      "precio_max": 0.66,
-      "fecha_entrada": "2026-12-03 18:17 UTC",
-      "tema": null
-    },
     "2750302": {
       "id": "2750302",
       "nombre": "Will Benjamin Netanyahu be the next leader out before 2027?",
@@ -93,9 +57,45 @@
       "cantidad": 48.53437113666106,
       "precio_entrada": 0.83,
       "costo": 40.283528043428674,
-      "precio_actual": 0.79,
+      "precio_actual": 0.8,
       "precio_max": 0.83,
       "fecha_entrada": "2026-12-03 22:07 UTC",
+      "tema": null
+    },
+    "1339768": {
+      "id": "1339768",
+      "nombre": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "lado": "YES",
+      "cantidad": 157.05185632689847,
+      "precio_entrada": 0.259,
+      "costo": 40.67643078866671,
+      "precio_actual": 0.259,
+      "precio_max": 0.259,
+      "fecha_entrada": "2026-12-04 05:31 UTC",
+      "tema": "Cripto"
+    },
+    "2252540": {
+      "id": "2252540",
+      "nombre": "Tesla and SpaceX merger officially announced by December 31?",
+      "lado": "YES",
+      "cantidad": 64.56576315661383,
+      "precio_entrada": 0.63,
+      "costo": 40.67643078866671,
+      "precio_actual": 0.63,
+      "precio_max": 0.63,
+      "fecha_entrada": "2026-12-04 05:31 UTC",
+      "tema": "Elon Musk"
+    },
+    "7277633": {
+      "id": "7277633",
+      "nombre": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+      "lado": "NO",
+      "cantidad": 50.84553848583338,
+      "precio_entrada": 0.8,
+      "costo": 40.67643078866671,
+      "precio_actual": 0.8,
+      "precio_max": 0.8,
+      "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     }
   },
@@ -161,9 +161,12 @@
     "tema:Medio Oriente": "2026-12-03T00:14:59.855729+00:00",
     "7185150": "2026-12-03T14:43:27.714342+00:00",
     "3215013": "2026-12-03T14:43:27.714503+00:00",
-    "tema:Tasas Fed": "2026-12-03T14:43:24.237253+00:00",
+    "tema:Tasas Fed": "2026-12-04T05:31:21.348573+00:00",
     "701502": "2026-12-03T18:17:52.873262+00:00",
-    "6439064": "2026-12-03T22:07:07.833624+00:00"
+    "6439064": "2026-12-03T22:07:07.833624+00:00",
+    "3215012": "2026-12-04T05:31:24.282242+00:00",
+    "1339767": "2026-12-04T05:31:24.282457+00:00",
+    "2299955": "2026-12-04T05:31:24.282514+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
