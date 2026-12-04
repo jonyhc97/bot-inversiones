@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.933,
+      "precio_actual": 0.9339999999999999,
       "precio_max": 0.935,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -33,8 +33,8 @@
       "cantidad": 71.98072461656848,
       "precio_entrada": 0.56,
       "costo": 40.30920578527835,
-      "precio_actual": 0.56,
-      "precio_max": 0.56,
+      "precio_actual": 0.61,
+      "precio_max": 0.61,
       "fecha_entrada": "2026-11-30 05:35 UTC",
       "tema": null
     },
@@ -69,8 +69,8 @@
       "cantidad": 157.05185632689847,
       "precio_entrada": 0.259,
       "costo": 40.67643078866671,
-      "precio_actual": 0.259,
-      "precio_max": 0.259,
+      "precio_actual": 0.275,
+      "precio_max": 0.275,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": "Cripto"
     },
@@ -81,7 +81,7 @@
       "cantidad": 64.56576315661383,
       "precio_entrada": 0.63,
       "costo": 40.67643078866671,
-      "precio_actual": 0.63,
+      "precio_actual": 0.6,
       "precio_max": 0.63,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": "Elon Musk"
