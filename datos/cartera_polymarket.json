@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 395.18864,
+  "efectivo": 357.161334,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -21,7 +21,7 @@
       "cantidad": 45.935287590259556,
       "precio_entrada": 0.88,
       "costo": 40.423053079428406,
-      "precio_actual": 0.95,
+      "precio_actual": 0.959,
       "precio_max": 0.97,
       "fecha_entrada": "2026-11-29 23:05 UTC",
       "tema": "Deportes"
@@ -36,18 +36,6 @@
       "precio_actual": 0.5800000000000001,
       "precio_max": 0.61,
       "fecha_entrada": "2026-11-30 05:35 UTC",
-      "tema": null
-    },
-    "5784291": {
-      "id": "5784291",
-      "nombre": "Next White House Press Secretary announced by December 31, 2026?",
-      "lado": "NO",
-      "cantidad": 60.26126791438308,
-      "precio_entrada": 0.6599999999999999,
-      "costo": 39.77243682349283,
-      "precio_actual": 0.76,
-      "precio_max": 0.77,
-      "fecha_entrada": "2026-12-01 06:39 UTC",
       "tema": null
     },
     "2750302": {
@@ -93,9 +81,21 @@
       "cantidad": 62.96119147680278,
       "precio_entrada": 0.64,
       "costo": 40.29516254515378,
-      "precio_actual": 0.65,
-      "precio_max": 0.65,
+      "precio_actual": 0.6699999999999999,
+      "precio_max": 0.6699999999999999,
       "fecha_entrada": "2026-12-04 17:22 UTC",
+      "tema": null
+    },
+    "2299954": {
+      "id": "2299954",
+      "nombre": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+      "lado": "YES",
+      "cantidad": 90.54120537097435,
+      "precio_entrada": 0.42,
+      "costo": 38.02730625580923,
+      "precio_actual": 0.42,
+      "precio_max": 0.42,
+      "fecha_entrada": "2026-12-05 05:23 UTC",
       "tema": null
     }
   },
@@ -170,7 +170,8 @@
     "1339768": "2026-12-04T13:42:56.025820+00:00",
     "tema:Cripto": "2026-12-04T13:42:52.820817+00:00",
     "2252540": "2026-12-04T17:22:44.643498+00:00",
-    "tema:Elon Musk": "2026-12-04T17:22:41.414209+00:00"
+    "tema:Elon Musk": "2026-12-04T17:22:41.414209+00:00",
+    "5784291": "2026-12-05T05:23:53.432592+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
