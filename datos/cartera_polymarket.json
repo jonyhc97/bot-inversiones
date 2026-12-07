@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.923,
+      "precio_actual": 0.931,
       "precio_max": 0.935,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -33,7 +33,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.88,
+      "precio_actual": 0.87,
       "precio_max": 0.89,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -57,7 +57,7 @@
       "cantidad": 62.96119147680278,
       "precio_entrada": 0.64,
       "costo": 40.29516254515378,
-      "precio_actual": 0.76,
+      "precio_actual": 0.75,
       "precio_max": 0.76,
       "fecha_entrada": "2026-12-04 17:22 UTC",
       "tema": null
@@ -93,7 +93,7 @@
       "cantidad": 44.53018011593167,
       "precio_entrada": 0.86,
       "costo": 38.295954899701236,
-      "precio_actual": 0.82,
+      "precio_actual": 0.83,
       "precio_max": 0.86,
       "fecha_entrada": "2026-12-06 19:17 UTC",
       "tema": null
