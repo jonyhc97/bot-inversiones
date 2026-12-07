@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 357.002995,
+  "efectivo": 355.025677,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -62,18 +62,6 @@
       "fecha_entrada": "2026-12-04 17:22 UTC",
       "tema": null
     },
-    "7276617": {
-      "id": "7276617",
-      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "lado": "NO",
-      "cantidad": 57.710405248114924,
-      "precio_entrada": 0.6699999999999999,
-      "costo": 38.66597151623699,
-      "precio_actual": 0.6799999999999999,
-      "precio_max": 0.7,
-      "fecha_entrada": "2026-12-06 17:07 UTC",
-      "tema": null
-    },
     "7276616": {
       "id": "7276616",
       "nombre": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
@@ -81,22 +69,34 @@
       "cantidad": 47.86994362462654,
       "precio_entrada": 0.8,
       "costo": 38.295954899701236,
-      "precio_actual": 0.8200000000000001,
+      "precio_actual": 0.8,
       "precio_max": 0.8200000000000001,
       "fecha_entrada": "2026-12-06 19:17 UTC",
       "tema": null
     },
-    "6999516": {
-      "id": "6999516",
-      "nombre": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "1747735": {
+      "id": "1747735",
+      "nombre": "Will Brock Purdy win the 2026 NFL MVP?",
       "lado": "YES",
-      "cantidad": 44.53018011593167,
-      "precio_entrada": 0.86,
-      "costo": 38.295954899701236,
-      "precio_actual": 0.82,
-      "precio_max": 0.86,
-      "fecha_entrada": "2026-12-06 19:17 UTC",
-      "tema": null
+      "cantidad": 59.72588364439179,
+      "precio_entrada": 0.64,
+      "costo": 38.22456553241075,
+      "precio_actual": 0.64,
+      "precio_max": 0.64,
+      "fecha_entrada": "2026-12-07 11:25 UTC",
+      "tema": "Deportes"
+    },
+    "7107374": {
+      "id": "7107374",
+      "nombre": "Marine Le Pen French presidential odds leader on December 31?",
+      "lado": "NO",
+      "cantidad": 115.83201676488108,
+      "precio_entrada": 0.32999999999999996,
+      "costo": 38.22456553241075,
+      "precio_actual": 0.32999999999999996,
+      "precio_max": 0.32999999999999996,
+      "fecha_entrada": "2026-12-07 11:25 UTC",
+      "tema": "Elecciones EE.UU."
     }
   },
   "vendidos": {
@@ -172,7 +172,9 @@
     "5784291": "2026-12-05T05:23:53.432592+00:00",
     "2243499": "2026-12-06T17:07:51.477622+00:00",
     "2750302": "2026-12-06T19:17:25.590214+00:00",
-    "2299954": "2026-12-06T19:17:25.633030+00:00"
+    "2299954": "2026-12-06T19:17:25.633030+00:00",
+    "7276617": "2026-12-07T11:25:38.124098+00:00",
+    "6999516": "2026-12-07T11:25:38.139567+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
