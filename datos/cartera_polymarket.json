@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 355.025677,
+  "efectivo": 349.387146,
   "posiciones": {
     "3128886": {
       "id": "3128886",
@@ -9,7 +9,7 @@
       "cantidad": 123.45679012345678,
       "precio_entrada": 0.81,
       "costo": 100.0,
-      "precio_actual": 0.925,
+      "precio_actual": 0.926,
       "precio_max": 0.935,
       "fecha_entrada": "2026-11-15 06:45 UTC",
       "tema": "Medio Oriente"
@@ -21,7 +21,7 @@
       "cantidad": 71.98072461656848,
       "precio_entrada": 0.56,
       "costo": 40.30920578527835,
-      "precio_actual": 0.65,
+      "precio_actual": 0.64,
       "precio_max": 0.65,
       "fecha_entrada": "2026-11-30 05:35 UTC",
       "tema": null
@@ -81,22 +81,22 @@
       "cantidad": 59.72588364439179,
       "precio_entrada": 0.64,
       "costo": 38.22456553241075,
-      "precio_actual": 0.64,
+      "precio_actual": 0.622,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-07 11:25 UTC",
       "tema": "Deportes"
     },
-    "7107374": {
-      "id": "7107374",
-      "nombre": "Marine Le Pen French presidential odds leader on December 31?",
+    "1747717": {
+      "id": "1747717",
+      "nombre": "Will Joe Burrow win the 2026 NFL MVP?",
       "lado": "NO",
-      "cantidad": 115.83201676488108,
-      "precio_entrada": 0.32999999999999996,
-      "costo": 38.22456553241075,
-      "precio_actual": 0.32999999999999996,
-      "precio_max": 0.32999999999999996,
-      "fecha_entrada": "2026-12-07 11:25 UTC",
-      "tema": "Elecciones EE.UU."
+      "cantidad": 46.089928719374136,
+      "precio_entrada": 0.821,
+      "costo": 37.839831478606165,
+      "precio_actual": 0.821,
+      "precio_max": 0.821,
+      "fecha_entrada": "2026-12-07 13:44 UTC",
+      "tema": "Deportes"
     }
   },
   "vendidos": {
@@ -174,7 +174,9 @@
     "2750302": "2026-12-06T19:17:25.590214+00:00",
     "2299954": "2026-12-06T19:17:25.633030+00:00",
     "7276617": "2026-12-07T11:25:38.124098+00:00",
-    "6999516": "2026-12-07T11:25:38.139567+00:00"
+    "6999516": "2026-12-07T11:25:38.139567+00:00",
+    "7107374": "2026-12-07T13:44:53.222972+00:00",
+    "tema:Elecciones EE.UU.": "2026-12-07T13:44:50.049792+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
