@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 420.893272,
+  "efectivo": 429.416076,
   "posiciones": {
     "7277466": {
       "id": "7277466",
@@ -45,7 +45,7 @@
       "cantidad": 59.72588364439179,
       "precio_entrada": 0.64,
       "costo": 38.22456553241075,
-      "precio_actual": 0.631,
+      "precio_actual": 0.632,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-07 11:25 UTC",
       "tema": "Deportes"
@@ -62,30 +62,6 @@
       "fecha_entrada": "2026-12-07 13:44 UTC",
       "tema": "Deportes"
     },
-    "3585431": {
-      "id": "3585431",
-      "nombre": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-      "lado": "NO",
-      "cantidad": 43.09188062642193,
-      "precio_entrada": 0.87,
-      "costo": 37.489936144987084,
-      "precio_actual": 0.83,
-      "precio_max": 0.87,
-      "fecha_entrada": "2026-12-07 17:23 UTC",
-      "tema": "Elon Musk"
-    },
-    "2872613": {
-      "id": "2872613",
-      "nombre": "Will Clavicular wear a Yarmulke in 2026?",
-      "lado": "NO",
-      "cantidad": 58.06010019775943,
-      "precio_entrada": 0.64,
-      "costo": 37.15846412656604,
-      "precio_actual": 0.63,
-      "precio_max": 0.64,
-      "fecha_entrada": "2026-12-08 03:22 UTC",
-      "tema": null
-    },
     "6364436": {
       "id": "6364436",
       "nombre": "Government shutdown by December 12?",
@@ -93,9 +69,33 @@
       "cantidad": 119.13348004504095,
       "precio_entrada": 0.31,
       "costo": 36.931378813962695,
-      "precio_actual": 0.31,
+      "precio_actual": 0.3,
       "precio_max": 0.31,
       "fecha_entrada": "2026-12-08 15:24 UTC",
+      "tema": null
+    },
+    "1339768": {
+      "id": "1339768",
+      "nombre": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "lado": "YES",
+      "cantidad": 84.29362464053864,
+      "precio_entrada": 0.444,
+      "costo": 37.426369340399155,
+      "precio_actual": 0.444,
+      "precio_max": 0.444,
+      "fecha_entrada": "2026-12-08 17:26 UTC",
+      "tema": "Cripto"
+    },
+    "7472925": {
+      "id": "7472925",
+      "nombre": "Netanyahu out by December 13, 2026?",
+      "lado": "YES",
+      "cantidad": 45.64191382975507,
+      "precio_entrada": 0.82,
+      "costo": 37.426369340399155,
+      "precio_actual": 0.82,
+      "precio_max": 0.82,
+      "fecha_entrada": "2026-12-08 17:26 UTC",
       "tema": null
     }
   },
@@ -164,8 +164,6 @@
     "3215012": "2026-12-04T05:31:24.282242+00:00",
     "1339767": "2026-12-04T05:31:24.282457+00:00",
     "2299955": "2026-12-04T05:31:24.282514+00:00",
-    "1339768": "2026-12-04T13:42:56.025820+00:00",
-    "tema:Cripto": "2026-12-04T13:42:52.820817+00:00",
     "2252540": "2026-12-04T17:22:44.643498+00:00",
     "5784291": "2026-12-05T05:23:53.432592+00:00",
     "2243499": "2026-12-06T17:07:51.477622+00:00",
@@ -179,7 +177,10 @@
     "3128886": "2026-12-07T19:48:53.340878+00:00",
     "7277635": "2026-12-07T21:19:20.760956+00:00",
     "7362307": "2026-12-08T03:22:03.623347+00:00",
-    "7362306": "2026-12-08T15:24:41.234985+00:00"
+    "7362306": "2026-12-08T15:24:41.234985+00:00",
+    "3585431": "2026-12-08T17:26:29.260328+00:00",
+    "tema:Elon Musk": "2026-12-08T17:26:26.197151+00:00",
+    "2872613": "2026-12-08T17:26:29.360461+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
