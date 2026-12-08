@@ -45,7 +45,7 @@
       "cantidad": 59.72588364439179,
       "precio_entrada": 0.64,
       "costo": 38.22456553241075,
-      "precio_actual": 0.632,
+      "precio_actual": 0.631,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-07 11:25 UTC",
       "tema": "Deportes"
@@ -69,7 +69,7 @@
       "cantidad": 43.09188062642193,
       "precio_entrada": 0.87,
       "costo": 37.489936144987084,
-      "precio_actual": 0.83,
+      "precio_actual": 0.81,
       "precio_max": 0.87,
       "fecha_entrada": "2026-12-07 17:23 UTC",
       "tema": "Elon Musk"
@@ -93,7 +93,7 @@
       "cantidad": 58.06010019775943,
       "precio_entrada": 0.64,
       "costo": 37.15846412656604,
-      "precio_actual": 0.62,
+      "precio_actual": 0.63,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-08 03:22 UTC",
       "tema": null
