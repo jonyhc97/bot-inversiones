@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 424.338068,
+  "efectivo": 420.893272,
   "posiciones": {
     "7277466": {
       "id": "7277466",
@@ -33,7 +33,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.94,
+      "precio_actual": 0.9299999999999999,
       "precio_max": 0.94,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -69,22 +69,10 @@
       "cantidad": 43.09188062642193,
       "precio_entrada": 0.87,
       "costo": 37.489936144987084,
-      "precio_actual": 0.81,
+      "precio_actual": 0.83,
       "precio_max": 0.87,
       "fecha_entrada": "2026-12-07 17:23 UTC",
       "tema": "Elon Musk"
-    },
-    "7362306": {
-      "id": "7362306",
-      "nombre": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-      "lado": "NO",
-      "cantidad": 56.75691933220652,
-      "precio_entrada": 0.6599999999999999,
-      "costo": 37.4595667592563,
-      "precio_actual": 0.61,
-      "precio_max": 0.6799999999999999,
-      "fecha_entrada": "2026-12-07 19:48 UTC",
-      "tema": null
     },
     "2872613": {
       "id": "2872613",
@@ -96,6 +84,18 @@
       "precio_actual": 0.63,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-08 03:22 UTC",
+      "tema": null
+    },
+    "6364436": {
+      "id": "6364436",
+      "nombre": "Government shutdown by December 12?",
+      "lado": "YES",
+      "cantidad": 119.13348004504095,
+      "precio_entrada": 0.31,
+      "costo": 36.931378813962695,
+      "precio_actual": 0.31,
+      "precio_max": 0.31,
+      "fecha_entrada": "2026-12-08 15:24 UTC",
       "tema": null
     }
   },
@@ -178,7 +178,8 @@
     "7276616": "2026-12-07T17:23:08.047278+00:00",
     "3128886": "2026-12-07T19:48:53.340878+00:00",
     "7277635": "2026-12-07T21:19:20.760956+00:00",
-    "7362307": "2026-12-08T03:22:03.623347+00:00"
+    "7362307": "2026-12-08T03:22:03.623347+00:00",
+    "7362306": "2026-12-08T15:24:41.234985+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
