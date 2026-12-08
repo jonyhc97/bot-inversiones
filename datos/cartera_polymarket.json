@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 429.416076,
+  "efectivo": 422.634697,
   "posiciones": {
     "7277466": {
       "id": "7277466",
@@ -9,7 +9,7 @@
       "cantidad": 71.98072461656848,
       "precio_entrada": 0.56,
       "costo": 40.30920578527835,
-      "precio_actual": 0.65,
+      "precio_actual": 0.6699999999999999,
       "precio_max": 0.6699999999999999,
       "fecha_entrada": "2026-11-30 05:35 UTC",
       "tema": null
@@ -21,7 +21,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.87,
+      "precio_actual": 0.88,
       "precio_max": 0.89,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -45,7 +45,7 @@
       "cantidad": 59.72588364439179,
       "precio_entrada": 0.64,
       "costo": 38.22456553241075,
-      "precio_actual": 0.632,
+      "precio_actual": 0.633,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-07 11:25 UTC",
       "tema": "Deportes"
@@ -74,18 +74,6 @@
       "fecha_entrada": "2026-12-08 15:24 UTC",
       "tema": null
     },
-    "1339768": {
-      "id": "1339768",
-      "nombre": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "lado": "YES",
-      "cantidad": 84.29362464053864,
-      "precio_entrada": 0.444,
-      "costo": 37.426369340399155,
-      "precio_actual": 0.444,
-      "precio_max": 0.444,
-      "fecha_entrada": "2026-12-08 17:26 UTC",
-      "tema": "Cripto"
-    },
     "7472925": {
       "id": "7472925",
       "nombre": "Netanyahu out by December 13, 2026?",
@@ -93,9 +81,21 @@
       "cantidad": 45.64191382975507,
       "precio_entrada": 0.82,
       "costo": 37.426369340399155,
-      "precio_actual": 0.82,
+      "precio_actual": 0.8,
       "precio_max": 0.82,
       "fecha_entrada": "2026-12-08 17:26 UTC",
+      "tema": null
+    },
+    "7277465": {
+      "id": "7277465",
+      "nombre": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
+      "lado": "NO",
+      "cantidad": 43.17102787332105,
+      "precio_entrada": 0.86,
+      "costo": 37.1270839710561,
+      "precio_actual": 0.86,
+      "precio_max": 0.86,
+      "fecha_entrada": "2026-12-08 19:25 UTC",
       "tema": null
     }
   },
@@ -180,7 +180,9 @@
     "7362306": "2026-12-08T15:24:41.234985+00:00",
     "3585431": "2026-12-08T17:26:29.260328+00:00",
     "tema:Elon Musk": "2026-12-08T17:26:26.197151+00:00",
-    "2872613": "2026-12-08T17:26:29.360461+00:00"
+    "2872613": "2026-12-08T17:26:29.360461+00:00",
+    "1339768": "2026-12-08T19:25:58.147524+00:00",
+    "tema:Cripto": "2026-12-08T19:25:54.607007+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
