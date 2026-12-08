@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 422.634697,
+  "efectivo": 414.32172,
   "posiciones": {
     "7277466": {
       "id": "7277466",
@@ -45,7 +45,7 @@
       "cantidad": 59.72588364439179,
       "precio_entrada": 0.64,
       "costo": 38.22456553241075,
-      "precio_actual": 0.633,
+      "precio_actual": 0.638,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-07 11:25 UTC",
       "tema": "Deportes"
@@ -57,22 +57,10 @@
       "cantidad": 46.089928719374136,
       "precio_entrada": 0.821,
       "costo": 37.839831478606165,
-      "precio_actual": 0.8240000000000001,
-      "precio_max": 0.8240000000000001,
+      "precio_actual": 0.846,
+      "precio_max": 0.846,
       "fecha_entrada": "2026-12-07 13:44 UTC",
       "tema": "Deportes"
-    },
-    "6364436": {
-      "id": "6364436",
-      "nombre": "Government shutdown by December 12?",
-      "lado": "YES",
-      "cantidad": 119.13348004504095,
-      "precio_entrada": 0.31,
-      "costo": 36.931378813962695,
-      "precio_actual": 0.3,
-      "precio_max": 0.31,
-      "fecha_entrada": "2026-12-08 15:24 UTC",
-      "tema": null
     },
     "7472925": {
       "id": "7472925",
@@ -81,8 +69,8 @@
       "cantidad": 45.64191382975507,
       "precio_entrada": 0.82,
       "costo": 37.426369340399155,
-      "precio_actual": 0.8,
-      "precio_max": 0.82,
+      "precio_actual": 0.84,
+      "precio_max": 0.84,
       "fecha_entrada": "2026-12-08 17:26 UTC",
       "tema": null
     },
@@ -93,9 +81,21 @@
       "cantidad": 43.17102787332105,
       "precio_entrada": 0.86,
       "costo": 37.1270839710561,
-      "precio_actual": 0.86,
+      "precio_actual": 0.85,
       "precio_max": 0.86,
       "fecha_entrada": "2026-12-08 19:25 UTC",
+      "tema": null
+    },
+    "4418549": {
+      "id": "4418549",
+      "nombre": "AI lab announces Riemann Hypothesis solution in 2026?",
+      "lado": "NO",
+      "cantidad": 49.206682989559134,
+      "precio_entrada": 0.75,
+      "costo": 36.90501224216935,
+      "precio_actual": 0.75,
+      "precio_max": 0.75,
+      "fecha_entrada": "2026-12-08 21:11 UTC",
       "tema": null
     }
   },
@@ -152,7 +152,6 @@
     "4383153": "2026-11-30T23:26:50.513780+00:00",
     "7276619": "2026-12-01T06:39:43.335526+00:00",
     "6975336": "2026-12-01T23:58:46.450203+00:00",
-    "4418549": "2026-12-02T14:38:28.927865+00:00",
     "567688": "2026-12-02T20:22:00.038674+00:00",
     "6299700": "2026-12-03T00:15:02.687033+00:00",
     "tema:Medio Oriente": "2026-12-03T00:14:59.855729+00:00",
@@ -182,7 +181,8 @@
     "tema:Elon Musk": "2026-12-08T17:26:26.197151+00:00",
     "2872613": "2026-12-08T17:26:29.360461+00:00",
     "1339768": "2026-12-08T19:25:58.147524+00:00",
-    "tema:Cripto": "2026-12-08T19:25:54.607007+00:00"
+    "tema:Cripto": "2026-12-08T19:25:54.607007+00:00",
+    "6364436": "2026-12-08T21:11:37.305699+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
