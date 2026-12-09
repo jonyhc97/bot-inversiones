@@ -9,7 +9,7 @@
       "cantidad": 71.98072461656848,
       "precio_entrada": 0.56,
       "costo": 40.30920578527835,
-      "precio_actual": 0.6599999999999999,
+      "precio_actual": 0.65,
       "precio_max": 0.6699999999999999,
       "fecha_entrada": "2026-11-30 05:35 UTC",
       "tema": null
@@ -33,8 +33,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.9299999999999999,
-      "precio_max": 0.94,
+      "precio_actual": 0.967,
+      "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -69,8 +69,8 @@
       "cantidad": 45.64191382975507,
       "precio_entrada": 0.82,
       "costo": 37.426369340399155,
-      "precio_actual": 0.85,
-      "precio_max": 0.87,
+      "precio_actual": 0.9,
+      "precio_max": 0.9,
       "fecha_entrada": "2026-12-08 17:26 UTC",
       "tema": null
     },
@@ -81,7 +81,7 @@
       "cantidad": 43.17102787332105,
       "precio_entrada": 0.86,
       "costo": 37.1270839710561,
-      "precio_actual": 0.86,
+      "precio_actual": 0.85,
       "precio_max": 0.86,
       "fecha_entrada": "2026-12-08 19:25 UTC",
       "tema": null
@@ -93,8 +93,8 @@
       "cantidad": 49.206682989559134,
       "precio_entrada": 0.75,
       "costo": 36.90501224216935,
-      "precio_actual": 0.77,
-      "precio_max": 0.77,
+      "precio_actual": 0.78,
+      "precio_max": 0.78,
       "fecha_entrada": "2026-12-08 21:11 UTC",
       "tema": null
     }
