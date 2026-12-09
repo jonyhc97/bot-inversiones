@@ -9,8 +9,8 @@
       "cantidad": 71.98072461656848,
       "precio_entrada": 0.56,
       "costo": 40.30920578527835,
-      "precio_actual": 0.6699999999999999,
-      "precio_max": 0.6699999999999999,
+      "precio_actual": 0.6799999999999999,
+      "precio_max": 0.6799999999999999,
       "fecha_entrada": "2026-11-30 05:35 UTC",
       "tema": null
     },
@@ -93,7 +93,7 @@
       "cantidad": 49.206682989559134,
       "precio_entrada": 0.75,
       "costo": 36.90501224216935,
-      "precio_actual": 0.77,
+      "precio_actual": 0.76,
       "precio_max": 0.78,
       "fecha_entrada": "2026-12-08 21:11 UTC",
       "tema": null
