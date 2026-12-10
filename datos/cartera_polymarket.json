@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 353.364853,
+  "efectivo": 365.317355,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,7 +9,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.9299999999999999,
+      "precio_actual": 0.94,
       "precio_max": 0.95,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.954,
+      "precio_actual": 0.957,
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -33,22 +33,10 @@
       "cantidad": 46.089928719374136,
       "precio_entrada": 0.821,
       "costo": 37.839831478606165,
-      "precio_actual": 0.83,
+      "precio_actual": 0.831,
       "precio_max": 0.846,
       "fecha_entrada": "2026-12-07 13:44 UTC",
       "tema": "Deportes"
-    },
-    "7472925": {
-      "id": "7472925",
-      "nombre": "Netanyahu out by December 13, 2026?",
-      "lado": "YES",
-      "cantidad": 45.64191382975507,
-      "precio_entrada": 0.82,
-      "costo": 37.426369340399155,
-      "precio_actual": 0.999,
-      "precio_max": 0.999,
-      "fecha_entrada": "2026-12-08 17:26 UTC",
-      "tema": null
     },
     "4418549": {
       "id": "4418549",
@@ -69,7 +57,7 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.7,
+      "precio_actual": 0.71,
       "precio_max": 0.71,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -93,10 +81,22 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.813,
-      "precio_max": 0.813,
+      "precio_actual": 0.919,
+      "precio_max": 0.919,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
+    },
+    "691340": {
+      "id": "691340",
+      "nombre": "AI bubble burst in 2026?",
+      "lado": "YES",
+      "cantidad": 51.12202116424357,
+      "precio_entrada": 0.659,
+      "costo": 33.689411947236515,
+      "precio_actual": 0.659,
+      "precio_max": 0.659,
+      "fecha_entrada": "2026-12-10 23:40 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -135,7 +135,6 @@
     "4412298": "2026-11-25T17:18:48.326385+00:00",
     "1796706": "2026-11-25T19:17:12.636322+00:00",
     "701501": "2026-11-25T19:17:12.680518+00:00",
-    "691340": "2026-11-25T19:17:12.720460+00:00",
     "4393420": "2026-11-25T21:16:45.946425+00:00",
     "7104785": "2026-11-25T21:16:45.975172+00:00",
     "6831496": "2026-11-26T05:28:35.961102+00:00",
@@ -188,7 +187,8 @@
     "2363844": "2026-12-10T14:13:58.527777+00:00",
     "7483135": "2026-12-10T14:13:58.527954+00:00",
     "1747735": "2026-12-10T17:53:52.038343+00:00",
-    "tema:Deportes": "2026-12-10T17:53:47.989073+00:00"
+    "tema:Deportes": "2026-12-10T17:53:47.989073+00:00",
+    "7472925": "2026-12-10T23:40:23.456400+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
