@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 352.585204,
+  "efectivo": 353.364853,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.9299999999999999,
-      "precio_max": 0.94,
+      "precio_actual": 0.95,
+      "precio_max": 0.95,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -21,22 +21,10 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.951,
+      "precio_actual": 0.954,
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
-    },
-    "1747735": {
-      "id": "1747735",
-      "nombre": "Will Brock Purdy win the 2026 NFL MVP?",
-      "lado": "YES",
-      "cantidad": 59.72588364439179,
-      "precio_entrada": 0.64,
-      "costo": 38.22456553241075,
-      "precio_actual": 0.611,
-      "precio_max": 0.64,
-      "fecha_entrada": "2026-12-07 11:25 UTC",
-      "tema": "Deportes"
     },
     "1747717": {
       "id": "1747717",
@@ -45,7 +33,7 @@
       "cantidad": 46.089928719374136,
       "precio_entrada": 0.821,
       "costo": 37.839831478606165,
-      "precio_actual": 0.837,
+      "precio_actual": 0.831,
       "precio_max": 0.846,
       "fecha_entrada": "2026-12-07 13:44 UTC",
       "tema": "Deportes"
@@ -57,8 +45,8 @@
       "cantidad": 45.64191382975507,
       "precio_entrada": 0.82,
       "costo": 37.426369340399155,
-      "precio_actual": 0.958,
-      "precio_max": 0.958,
+      "precio_actual": 0.969,
+      "precio_max": 0.969,
       "fecha_entrada": "2026-12-08 17:26 UTC",
       "tema": null
     },
@@ -93,10 +81,22 @@
       "cantidad": 40.735465851228845,
       "precio_entrada": 0.82,
       "costo": 33.40308199800765,
-      "precio_actual": 0.8,
-      "precio_max": 0.82,
+      "precio_actual": 0.83,
+      "precio_max": 0.83,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
+    },
+    "666596": {
+      "id": "666596",
+      "nombre": "Will Trump meet with Mohammed bin Salman in 2026?",
+      "lado": "NO",
+      "cantidad": 41.24236500035291,
+      "precio_entrada": 0.808,
+      "costo": 33.323830920285154,
+      "precio_actual": 0.808,
+      "precio_max": 0.808,
+      "fecha_entrada": "2026-12-10 17:53 UTC",
+      "tema": "Trump"
     }
   },
   "vendidos": {
@@ -186,7 +186,9 @@
     "7277466": "2026-12-10T11:58:45.550432+00:00",
     "7277465": "2026-12-10T11:58:45.999849+00:00",
     "2363844": "2026-12-10T14:13:58.527777+00:00",
-    "7483135": "2026-12-10T14:13:58.527954+00:00"
+    "7483135": "2026-12-10T14:13:58.527954+00:00",
+    "1747735": "2026-12-10T17:53:52.038343+00:00",
+    "tema:Deportes": "2026-12-10T17:53:47.989073+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
