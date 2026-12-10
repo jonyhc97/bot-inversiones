@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 419.348512,
+  "efectivo": 352.585204,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,7 +9,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.9299999999999999,
+      "precio_actual": 0.94,
       "precio_max": 0.94,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.9390000000000001,
+      "precio_actual": 0.951,
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -33,7 +33,7 @@
       "cantidad": 59.72588364439179,
       "precio_entrada": 0.64,
       "costo": 38.22456553241075,
-      "precio_actual": 0.618,
+      "precio_actual": 0.615,
       "precio_max": 0.64,
       "fecha_entrada": "2026-12-07 11:25 UTC",
       "tema": "Deportes"
@@ -45,7 +45,7 @@
       "cantidad": 46.089928719374136,
       "precio_entrada": 0.821,
       "costo": 37.839831478606165,
-      "precio_actual": 0.841,
+      "precio_actual": 0.839,
       "precio_max": 0.846,
       "fecha_entrada": "2026-12-07 13:44 UTC",
       "tema": "Deportes"
@@ -74,28 +74,28 @@
       "fecha_entrada": "2026-12-08 21:11 UTC",
       "tema": null
     },
-    "2363844": {
-      "id": "2363844",
-      "nombre": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-      "lado": "YES",
-      "cantidad": 43.10353433867765,
-      "precio_entrada": 0.86,
-      "costo": 37.069039531262774,
-      "precio_actual": 0.86,
-      "precio_max": 0.86,
-      "fecha_entrada": "2026-12-10 11:58 UTC",
+    "7277636": {
+      "id": "7277636",
+      "nombre": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
+      "lado": "NO",
+      "cantidad": 47.04659436339106,
+      "precio_entrada": 0.71,
+      "costo": 33.40308199800765,
+      "precio_actual": 0.71,
+      "precio_max": 0.71,
+      "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
     },
-    "7483135": {
-      "id": "7483135",
-      "nombre": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+    "5673503": {
+      "id": "5673503",
+      "nombre": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
       "lado": "YES",
-      "cantidad": 42.608091415244566,
-      "precio_entrada": 0.87,
-      "costo": 37.069039531262774,
-      "precio_actual": 0.87,
-      "precio_max": 0.87,
-      "fecha_entrada": "2026-12-10 11:58 UTC",
+      "cantidad": 40.735465851228845,
+      "precio_entrada": 0.82,
+      "costo": 33.40308199800765,
+      "precio_actual": 0.82,
+      "precio_max": 0.82,
+      "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
     }
   },
@@ -184,7 +184,9 @@
     "tema:Cripto": "2026-12-08T19:25:54.607007+00:00",
     "6364436": "2026-12-08T21:11:37.305699+00:00",
     "7277466": "2026-12-10T11:58:45.550432+00:00",
-    "7277465": "2026-12-10T11:58:45.999849+00:00"
+    "7277465": "2026-12-10T11:58:45.999849+00:00",
+    "2363844": "2026-12-10T14:13:58.527777+00:00",
+    "7483135": "2026-12-10T14:13:58.527954+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }

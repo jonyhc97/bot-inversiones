@@ -243,3 +243,7 @@
 2026-12-10 11:58 UTC,VENTA,7277465,Will the average Ornn B300 rental price in December 2026 be above $11.50?,NO,43.171028,0.8,34.54,-2.59,CAMBIO DE TENDENCIA
 2026-12-10 11:58 UTC,COMPRA,2363844,Will Zohran Mamdani be TIME Person of the Year 2026?,YES,43.103534,0.86,37.07,0.0,"Probabilidad subiendo: +70.0 pts en 24h, +70.0 pts en 7 dias"
 2026-12-10 11:58 UTC,COMPRA,7483135,Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?,YES,42.608091,0.87,37.07,0.0,"Probabilidad subiendo: +49.5 pts en 24h, +49.5 pts en 7 dias"
+2026-12-10 14:13 UTC,VENTA,2363844,Will Zohran Mamdani be TIME Person of the Year 2026?,YES,43.103534,0.0005,0.02,-37.05,STOP LOSS (-99.9%)
+2026-12-10 14:13 UTC,VENTA,7483135,Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?,YES,42.608091,0.0005,0.02,-37.05,STOP LOSS (-99.9%)
+2026-12-10 14:13 UTC,COMPRA,7277636,Will the average Ornn B200 rental price in December 2026 be above $8.80?,NO,47.046594,0.71,33.4,0.0,"Probabilidad bajando: -11.0 pts en 24h, -34.0 pts en 7 dias"
+2026-12-10 14:13 UTC,COMPRA,5673503,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,YES,40.735466,0.82,33.4,0.0,"Probabilidad subiendo: +24.0 pts en 24h, +13.5 pts en 7 dias"
