@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 365.317355,
+  "efectivo": 357.585178,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -45,7 +45,7 @@
       "cantidad": 49.206682989559134,
       "precio_entrada": 0.75,
       "costo": 36.90501224216935,
-      "precio_actual": 0.78,
+      "precio_actual": 0.79,
       "precio_max": 0.83,
       "fecha_entrada": "2026-12-08 21:11 UTC",
       "tema": null
@@ -57,7 +57,7 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.72,
+      "precio_actual": 0.71,
       "precio_max": 0.73,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -69,7 +69,7 @@
       "cantidad": 40.735465851228845,
       "precio_entrada": 0.82,
       "costo": 33.40308199800765,
-      "precio_actual": 0.88,
+      "precio_actual": 0.87,
       "precio_max": 0.89,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -81,22 +81,22 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.972,
-      "precio_max": 0.972,
+      "precio_actual": 0.974,
+      "precio_max": 0.974,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
     },
-    "691340": {
-      "id": "691340",
-      "nombre": "AI bubble burst in 2026?",
+    "4338143": {
+      "id": "4338143",
+      "nombre": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
       "lado": "YES",
-      "cantidad": 51.12202116424357,
-      "precio_entrada": 0.659,
-      "costo": 33.689411947236515,
-      "precio_actual": 0.604,
-      "precio_max": 0.668,
-      "fecha_entrada": "2026-12-10 23:40 UTC",
-      "tema": null
+      "cantidad": 37.04923249945614,
+      "precio_entrada": 0.9,
+      "costo": 33.34430924951052,
+      "precio_actual": 0.9,
+      "precio_max": 0.9,
+      "fecha_entrada": "2026-12-11 19:47 UTC",
+      "tema": "Guerra"
     }
   },
   "vendidos": {
@@ -143,7 +143,6 @@
     "690683": "2026-11-28T07:37:21.859981+00:00",
     "2750319": "2026-11-28T19:16:27.268801+00:00",
     "4713962": "2026-11-29T13:24:49.237793+00:00",
-    "tema:Guerra": "2026-11-29T13:24:45.625256+00:00",
     "4412321": "2026-11-29T15:03:37.032324+00:00",
     "6454821": "2026-11-29T17:08:10.443730+00:00",
     "6600819": "2026-11-30T05:35:58.876435+00:00",
@@ -188,7 +187,8 @@
     "7483135": "2026-12-10T14:13:58.527954+00:00",
     "1747735": "2026-12-10T17:53:52.038343+00:00",
     "tema:Deportes": "2026-12-10T17:53:47.989073+00:00",
-    "7472925": "2026-12-10T23:40:23.456400+00:00"
+    "7472925": "2026-12-10T23:40:23.456400+00:00",
+    "691340": "2026-12-11T19:47:55.924108+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
