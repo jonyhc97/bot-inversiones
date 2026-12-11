@@ -9,7 +9,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.94,
+      "precio_actual": 0.9299999999999999,
       "precio_max": 0.95,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.957,
+      "precio_actual": 0.955,
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -33,7 +33,7 @@
       "cantidad": 46.089928719374136,
       "precio_entrada": 0.821,
       "costo": 37.839831478606165,
-      "precio_actual": 0.831,
+      "precio_actual": 0.83,
       "precio_max": 0.846,
       "fecha_entrada": "2026-12-07 13:44 UTC",
       "tema": "Deportes"
@@ -81,8 +81,8 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.919,
-      "precio_max": 0.919,
+      "precio_actual": 0.966,
+      "precio_max": 0.966,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
     },
@@ -93,7 +93,7 @@
       "cantidad": 51.12202116424357,
       "precio_entrada": 0.659,
       "costo": 33.689411947236515,
-      "precio_actual": 0.659,
+      "precio_actual": 0.651,
       "precio_max": 0.659,
       "fecha_entrada": "2026-12-10 23:40 UTC",
       "tema": null
