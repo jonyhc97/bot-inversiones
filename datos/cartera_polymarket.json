@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 353.943199,
+  "efectivo": 347.826266,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.955,
+      "precio_actual": 0.953,
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -69,22 +69,10 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.973,
+      "precio_actual": 0.967,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
-    },
-    "3128768": {
-      "id": "3128768",
-      "nombre": "Iran full airspace closure by December 31?",
-      "lado": "YES",
-      "cantidad": 57.69897048002531,
-      "precio_entrada": 0.58,
-      "costo": 33.46540287841468,
-      "precio_actual": 0.5,
-      "precio_max": 0.69,
-      "fecha_entrada": "2026-12-11 23:27 UTC",
-      "tema": "Medio Oriente"
     },
     "7494893": {
       "id": "7494893",
@@ -96,6 +84,18 @@
       "precio_actual": 0.743,
       "precio_max": 0.743,
       "fecha_entrada": "2026-12-12 13:43 UTC",
+      "tema": "Cripto"
+    },
+    "7612069": {
+      "id": "7612069",
+      "nombre": "Will Bitcoin dip to $42,500 in December?",
+      "lado": "NO",
+      "cantidad": 53.714571856449076,
+      "precio_entrada": 0.608,
+      "costo": 32.65845968872104,
+      "precio_actual": 0.608,
+      "precio_max": 0.608,
+      "fecha_entrada": "2026-12-12 15:25 UTC",
       "tema": "Cripto"
     }
   },
@@ -189,7 +189,8 @@
     "4338143": "2026-12-11T23:27:12.784683+00:00",
     "1747717": "2026-12-12T07:59:34.955164+00:00",
     "7393476": "2026-12-12T13:43:39.952373+00:00",
-    "tema:Medio Oriente": "2026-12-12T13:43:36.894240+00:00"
+    "tema:Medio Oriente": "2026-12-12T15:25:47.706799+00:00",
+    "3128768": "2026-12-12T15:25:50.711027+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
