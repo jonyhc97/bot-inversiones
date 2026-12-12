@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 361.169008,
+  "efectivo": 363.937255,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -25,18 +25,6 @@
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
-    },
-    "1747717": {
-      "id": "1747717",
-      "nombre": "Will Joe Burrow win the 2026 NFL MVP?",
-      "lado": "NO",
-      "cantidad": 46.089928719374136,
-      "precio_entrada": 0.821,
-      "costo": 37.839831478606165,
-      "precio_actual": 0.8,
-      "precio_max": 0.846,
-      "fecha_entrada": "2026-12-07 13:44 UTC",
-      "tema": "Deportes"
     },
     "4418549": {
       "id": "4418549",
@@ -81,7 +69,7 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.973,
+      "precio_actual": 0.972,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
@@ -93,9 +81,21 @@
       "cantidad": 57.69897048002531,
       "precio_entrada": 0.58,
       "costo": 33.46540287841468,
-      "precio_actual": 0.63,
+      "precio_actual": 0.64,
       "precio_max": 0.69,
       "fecha_entrada": "2026-12-11 23:27 UTC",
+      "tema": "Medio Oriente"
+    },
+    "7393476": {
+      "id": "7393476",
+      "nombre": "Iran full airspace closure by December 15, 2026?",
+      "lado": "YES",
+      "cantidad": 51.11360083515808,
+      "precio_entrada": 0.66,
+      "costo": 33.73497655120433,
+      "precio_actual": 0.66,
+      "precio_max": 0.66,
+      "fecha_entrada": "2026-12-12 07:59 UTC",
       "tema": "Medio Oriente"
     }
   },
@@ -184,10 +184,11 @@
     "2363844": "2026-12-10T14:13:58.527777+00:00",
     "7483135": "2026-12-10T14:13:58.527954+00:00",
     "1747735": "2026-12-10T17:53:52.038343+00:00",
-    "tema:Deportes": "2026-12-10T17:53:47.989073+00:00",
+    "tema:Deportes": "2026-12-12T07:59:31.798528+00:00",
     "7472925": "2026-12-10T23:40:23.456400+00:00",
     "691340": "2026-12-11T19:47:55.924108+00:00",
-    "4338143": "2026-12-11T23:27:12.784683+00:00"
+    "4338143": "2026-12-11T23:27:12.784683+00:00",
+    "1747717": "2026-12-12T07:59:34.955164+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
