@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 318.274744,
+  "efectivo": 317.942414,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.953,
+      "precio_actual": 0.955,
       "precio_max": 0.967,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -33,7 +33,7 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.71,
+      "precio_actual": 0.72,
       "precio_max": 0.73,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -57,7 +57,7 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.967,
+      "precio_actual": 0.972,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
@@ -69,8 +69,8 @@
       "cantidad": 44.13286918907785,
       "precio_entrada": 0.743,
       "costo": 32.79072180748484,
-      "precio_actual": 0.749,
-      "precio_max": 0.749,
+      "precio_actual": 0.775,
+      "precio_max": 0.775,
       "fecha_entrada": "2026-12-12 13:43 UTC",
       "tema": "Cripto"
     },
@@ -81,21 +81,21 @@
       "cantidad": 53.714571856449076,
       "precio_entrada": 0.608,
       "costo": 32.65845968872104,
-      "precio_actual": 0.596,
-      "precio_max": 0.608,
+      "precio_actual": 0.64,
+      "precio_max": 0.64,
       "fecha_entrada": "2026-12-12 15:25 UTC",
       "tema": "Cripto"
     },
-    "7362306": {
-      "id": "7362306",
-      "nombre": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-      "lado": "NO",
-      "cantidad": 44.97773914924576,
-      "precio_entrada": 0.6799999999999999,
-      "costo": 30.58486262148711,
-      "precio_actual": 0.6799999999999999,
-      "precio_max": 0.6799999999999999,
-      "fecha_entrada": "2026-12-12 19:36 UTC",
+    "7276618": {
+      "id": "7276618",
+      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "lado": "YES",
+      "cantidad": 44.16741766084215,
+      "precio_entrada": 0.7,
+      "costo": 30.917192362589503,
+      "precio_actual": 0.7,
+      "precio_max": 0.7,
+      "fecha_entrada": "2026-12-13 06:25 UTC",
       "tema": null
     }
   },
@@ -189,7 +189,8 @@
     "7393476": "2026-12-12T13:43:39.952373+00:00",
     "tema:Medio Oriente": "2026-12-12T15:25:47.706799+00:00",
     "3128768": "2026-12-12T15:25:50.711027+00:00",
-    "4418549": "2026-12-12T19:36:36.087003+00:00"
+    "4418549": "2026-12-12T19:36:36.087003+00:00",
+    "7362306": "2026-12-13T06:25:12.317371+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
