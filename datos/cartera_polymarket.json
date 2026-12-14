@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.962,
-      "precio_max": 0.962,
+      "precio_actual": 0.966,
+      "precio_max": 0.966,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.977,
-      "precio_max": 0.977,
+      "precio_actual": 0.978,
+      "precio_max": 0.978,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -33,7 +33,7 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.78,
+      "precio_actual": 0.77,
       "precio_max": 0.78,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -57,7 +57,7 @@
       "cantidad": 44.13286918907785,
       "precio_entrada": 0.743,
       "costo": 32.79072180748484,
-      "precio_actual": 0.719,
+      "precio_actual": 0.732,
       "precio_max": 0.775,
       "fecha_entrada": "2026-12-12 13:43 UTC",
       "tema": "Cripto"
@@ -69,8 +69,8 @@
       "cantidad": 58.670394275688516,
       "precio_entrada": 0.52,
       "costo": 30.50860502335803,
-      "precio_actual": 0.52,
-      "precio_max": 0.52,
+      "precio_actual": 0.54,
+      "precio_max": 0.54,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": null
     },
@@ -81,8 +81,8 @@
       "cantidad": 60.17476335968053,
       "precio_entrada": 0.507,
       "costo": 30.50860502335803,
-      "precio_actual": 0.507,
-      "precio_max": 0.507,
+      "precio_actual": 0.539,
+      "precio_max": 0.539,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": null
     },
@@ -93,7 +93,7 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.78,
+      "precio_actual": 0.77,
       "precio_max": 0.78,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
