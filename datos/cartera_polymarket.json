@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 317.942414,
+  "efectivo": 317.789523,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.96,
-      "precio_max": 0.961,
+      "precio_actual": 0.962,
+      "precio_max": 0.962,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.962,
-      "precio_max": 0.967,
+      "precio_actual": 0.977,
+      "precio_max": 0.977,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -33,20 +33,8 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.75,
-      "precio_max": 0.75,
-      "fecha_entrada": "2026-12-10 14:13 UTC",
-      "tema": null
-    },
-    "5673503": {
-      "id": "5673503",
-      "nombre": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
-      "lado": "YES",
-      "cantidad": 40.735465851228845,
-      "precio_entrada": 0.82,
-      "costo": 33.40308199800765,
-      "precio_actual": 0.88,
-      "precio_max": 0.91,
+      "precio_actual": 0.78,
+      "precio_max": 0.78,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
     },
@@ -57,7 +45,7 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.968,
+      "precio_actual": 0.961,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
@@ -69,34 +57,46 @@
       "cantidad": 44.13286918907785,
       "precio_entrada": 0.743,
       "costo": 32.79072180748484,
-      "precio_actual": 0.747,
+      "precio_actual": 0.719,
       "precio_max": 0.775,
       "fecha_entrada": "2026-12-12 13:43 UTC",
       "tema": "Cripto"
     },
-    "7612069": {
-      "id": "7612069",
-      "nombre": "Will Bitcoin dip to $42,500 in December?",
+    "678414": {
+      "id": "678414",
+      "nombre": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
       "lado": "NO",
-      "cantidad": 53.714571856449076,
-      "precio_entrada": 0.608,
-      "costo": 32.65845968872104,
-      "precio_actual": 0.589,
-      "precio_max": 0.64,
-      "fecha_entrada": "2026-12-12 15:25 UTC",
-      "tema": "Cripto"
-    },
-    "7276618": {
-      "id": "7276618",
-      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-      "lado": "YES",
-      "cantidad": 44.16741766084215,
-      "precio_entrada": 0.7,
-      "costo": 30.917192362589503,
-      "precio_actual": 0.6,
-      "precio_max": 0.7,
-      "fecha_entrada": "2026-12-13 06:25 UTC",
+      "cantidad": 58.670394275688516,
+      "precio_entrada": 0.52,
+      "costo": 30.50860502335803,
+      "precio_actual": 0.52,
+      "precio_max": 0.52,
+      "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": null
+    },
+    "678416": {
+      "id": "678416",
+      "nombre": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "lado": "YES",
+      "cantidad": 60.17476335968053,
+      "precio_entrada": 0.507,
+      "costo": 30.50860502335803,
+      "precio_actual": 0.507,
+      "precio_max": 0.507,
+      "fecha_entrada": "2026-12-14 02:07 UTC",
+      "tema": null
+    },
+    "3215013": {
+      "id": "3215013",
+      "nombre": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "lado": "YES",
+      "cantidad": 39.113596183792346,
+      "precio_entrada": 0.78,
+      "costo": 30.50860502335803,
+      "precio_actual": 0.78,
+      "precio_max": 0.78,
+      "fecha_entrada": "2026-12-14 02:07 UTC",
+      "tema": "Tasas Fed"
     }
   },
   "vendidos": {
@@ -152,8 +152,6 @@
     "567688": "2026-12-02T20:22:00.038674+00:00",
     "6299700": "2026-12-03T00:15:02.687033+00:00",
     "7185150": "2026-12-03T14:43:27.714342+00:00",
-    "3215013": "2026-12-03T14:43:27.714503+00:00",
-    "tema:Tasas Fed": "2026-12-04T05:31:21.348573+00:00",
     "701502": "2026-12-03T18:17:52.873262+00:00",
     "6439064": "2026-12-03T22:07:07.833624+00:00",
     "3215012": "2026-12-04T05:31:24.282242+00:00",
@@ -180,7 +178,6 @@
     "7277465": "2026-12-10T11:58:45.999849+00:00",
     "2363844": "2026-12-10T14:13:58.527777+00:00",
     "7483135": "2026-12-10T14:13:58.527954+00:00",
-    "1747735": "2026-12-10T17:53:52.038343+00:00",
     "tema:Deportes": "2026-12-12T07:59:31.798528+00:00",
     "7472925": "2026-12-10T23:40:23.456400+00:00",
     "691340": "2026-12-11T19:47:55.924108+00:00",
@@ -190,7 +187,11 @@
     "tema:Medio Oriente": "2026-12-12T15:25:47.706799+00:00",
     "3128768": "2026-12-12T15:25:50.711027+00:00",
     "4418549": "2026-12-12T19:36:36.087003+00:00",
-    "7362306": "2026-12-13T06:25:12.317371+00:00"
+    "7362306": "2026-12-13T06:25:12.317371+00:00",
+    "5673503": "2026-12-14T02:07:00.150550+00:00",
+    "7612069": "2026-12-14T02:07:00.181869+00:00",
+    "tema:Cripto": "2026-12-14T02:06:57.322048+00:00",
+    "7276618": "2026-12-14T02:07:00.182032+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }

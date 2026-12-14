@@ -265,3 +265,9 @@
 2026-12-12 19:36 UTC,COMPRA,7362306,Will the average Ornn H200 rental price in December 2026 be above $6.25?,NO,44.977739,0.68,30.58,0.0,"Probabilidad bajando: -17.0 pts en 24h, -19.0 pts en 7 dias"
 2026-12-13 06:25 UTC,VENTA,7362306,Will the average Ornn H200 rental price in December 2026 be above $6.25?,NO,44.977739,0.68,30.58,0.0,CAMBIO DE TENDENCIA
 2026-12-13 06:25 UTC,COMPRA,7276618,Will the average Ornn H100 rental price in December 2026 be above $2.90?,YES,44.167418,0.7,30.92,0.0,"Probabilidad subiendo: +31.5 pts en 24h, +14.0 pts en 7 dias"
+2026-12-14 02:07 UTC,VENTA,5673503,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,YES,40.735466,0.89,36.25,2.85,VENCE PRONTO
+2026-12-14 02:07 UTC,VENTA,7612069,"Will Bitcoin dip to $42,500 in December?",NO,53.714572,0.541,29.06,-3.6,CAMBIO DE TENDENCIA
+2026-12-14 02:07 UTC,VENTA,7276618,Will the average Ornn H100 rental price in December 2026 be above $2.90?,YES,44.167418,0.59,26.06,-4.86,STOP LOSS (-15.7%)
+2026-12-14 02:07 UTC,COMPRA,678414,Will Spider-Man: Brand New Day be the top grossing movie of 2026?,NO,58.670394,0.52,30.51,0.0,"Probabilidad bajando: -11.0 pts en 24h, -29.5 pts en 7 dias"
+2026-12-14 02:07 UTC,COMPRA,678416,Will Avengers: Doomsday be the top grossing movie of 2026?,YES,60.174763,0.507,30.51,0.0,"Probabilidad subiendo: +9.8 pts en 24h, +28.1 pts en 7 dias"
+2026-12-14 02:07 UTC,COMPRA,3215013,Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,YES,39.113596,0.78,30.51,0.0,"Probabilidad subiendo: +3.0 pts en 24h, +24.0 pts en 7 dias"
