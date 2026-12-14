@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 319.774157,
+  "efectivo": 315.265494,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,7 +9,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.98,
+      "precio_actual": 0.979,
       "precio_max": 0.98,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.977,
-      "precio_max": 0.978,
+      "precio_actual": 0.979,
+      "precio_max": 0.979,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -33,8 +33,8 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.79,
-      "precio_max": 0.79,
+      "precio_actual": 0.81,
+      "precio_max": 0.81,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
     },
@@ -45,22 +45,10 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.963,
+      "precio_actual": 0.955,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
-    },
-    "678414": {
-      "id": "678414",
-      "nombre": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-      "lado": "NO",
-      "cantidad": 58.670394275688516,
-      "precio_entrada": 0.52,
-      "costo": 30.50860502335803,
-      "precio_actual": 0.52,
-      "precio_max": 0.54,
-      "fecha_entrada": "2026-12-14 02:07 UTC",
-      "tema": null
     },
     "678416": {
       "id": "678416",
@@ -69,7 +57,7 @@
       "cantidad": 60.17476335968053,
       "precio_entrada": 0.507,
       "costo": 30.50860502335803,
-      "precio_actual": 0.521,
+      "precio_actual": 0.441,
       "precio_max": 0.539,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": null
@@ -93,9 +81,21 @@
       "cantidad": 39.26866243448214,
       "precio_entrada": 0.78,
       "costo": 30.629556698896067,
-      "precio_actual": 0.8200000000000001,
-      "precio_max": 0.8200000000000001,
+      "precio_actual": 0.84,
+      "precio_max": 0.84,
       "fecha_entrada": "2026-12-14 06:15 UTC",
+      "tema": null
+    },
+    "7277466": {
+      "id": "7277466",
+      "nombre": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+      "lado": "NO",
+      "cantidad": 39.899521233159696,
+      "precio_entrada": 0.76,
+      "costo": 30.32363613720137,
+      "precio_actual": 0.76,
+      "precio_max": 0.76,
+      "fecha_entrada": "2026-12-14 12:08 UTC",
       "tema": null
     }
   },
@@ -173,7 +173,6 @@
     "tema:Elon Musk": "2026-12-08T17:26:26.197151+00:00",
     "2872613": "2026-12-08T17:26:29.360461+00:00",
     "6364436": "2026-12-08T21:11:37.305699+00:00",
-    "7277466": "2026-12-10T11:58:45.550432+00:00",
     "7277465": "2026-12-10T11:58:45.999849+00:00",
     "2363844": "2026-12-10T14:13:58.527777+00:00",
     "7483135": "2026-12-10T14:13:58.527954+00:00",
@@ -191,7 +190,8 @@
     "7612069": "2026-12-14T02:07:00.181869+00:00",
     "tema:Cripto": "2026-12-14T06:15:43.059101+00:00",
     "7276618": "2026-12-14T02:07:00.182032+00:00",
-    "7494893": "2026-12-14T06:15:45.982860+00:00"
+    "7494893": "2026-12-14T06:15:45.982860+00:00",
+    "678414": "2026-12-14T12:08:46.468343+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
