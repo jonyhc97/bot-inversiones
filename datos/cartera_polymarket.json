@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 317.789523,
+  "efectivo": 319.774157,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.966,
-      "precio_max": 0.966,
+      "precio_actual": 0.969,
+      "precio_max": 0.969,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -33,7 +33,7 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.77,
+      "precio_actual": 0.78,
       "precio_max": 0.78,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -45,22 +45,10 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.961,
+      "precio_actual": 0.963,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
-    },
-    "7494893": {
-      "id": "7494893",
-      "nombre": "Will Bitcoin dip to $40,000 in December?",
-      "lado": "NO",
-      "cantidad": 44.13286918907785,
-      "precio_entrada": 0.743,
-      "costo": 32.79072180748484,
-      "precio_actual": 0.732,
-      "precio_max": 0.775,
-      "fecha_entrada": "2026-12-12 13:43 UTC",
-      "tema": "Cripto"
     },
     "678414": {
       "id": "678414",
@@ -69,7 +57,7 @@
       "cantidad": 58.670394275688516,
       "precio_entrada": 0.52,
       "costo": 30.50860502335803,
-      "precio_actual": 0.54,
+      "precio_actual": 0.52,
       "precio_max": 0.54,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": null
@@ -81,7 +69,7 @@
       "cantidad": 60.17476335968053,
       "precio_entrada": 0.507,
       "costo": 30.50860502335803,
-      "precio_actual": 0.539,
+      "precio_actual": 0.531,
       "precio_max": 0.539,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": null
@@ -97,6 +85,18 @@
       "precio_max": 0.78,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
+    },
+    "7276617": {
+      "id": "7276617",
+      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+      "lado": "NO",
+      "cantidad": 39.26866243448214,
+      "precio_entrada": 0.78,
+      "costo": 30.629556698896067,
+      "precio_actual": 0.78,
+      "precio_max": 0.78,
+      "fecha_entrada": "2026-12-14 06:15 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -162,7 +162,6 @@
     "2243499": "2026-12-06T17:07:51.477622+00:00",
     "2750302": "2026-12-06T19:17:25.590214+00:00",
     "2299954": "2026-12-06T19:17:25.633030+00:00",
-    "7276617": "2026-12-07T11:25:38.124098+00:00",
     "6999516": "2026-12-07T11:25:38.139567+00:00",
     "7107374": "2026-12-07T13:44:53.222972+00:00",
     "tema:Elecciones EE.UU.": "2026-12-07T13:44:50.049792+00:00",
@@ -190,8 +189,9 @@
     "7362306": "2026-12-13T06:25:12.317371+00:00",
     "5673503": "2026-12-14T02:07:00.150550+00:00",
     "7612069": "2026-12-14T02:07:00.181869+00:00",
-    "tema:Cripto": "2026-12-14T02:06:57.322048+00:00",
-    "7276618": "2026-12-14T02:07:00.182032+00:00"
+    "tema:Cripto": "2026-12-14T06:15:43.059101+00:00",
+    "7276618": "2026-12-14T02:07:00.182032+00:00",
+    "7494893": "2026-12-14T06:15:45.982860+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
