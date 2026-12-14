@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.982,
-      "precio_max": 0.982,
+      "precio_actual": 0.983,
+      "precio_max": 0.983,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.98,
-      "precio_max": 0.98,
+      "precio_actual": 0.981,
+      "precio_max": 0.981,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -45,7 +45,7 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.965,
+      "precio_actual": 0.975,
       "precio_max": 0.975,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
@@ -57,7 +57,7 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.78,
+      "precio_actual": 0.79,
       "precio_max": 0.8,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
@@ -69,8 +69,8 @@
       "cantidad": 39.26866243448214,
       "precio_entrada": 0.78,
       "costo": 30.629556698896067,
-      "precio_actual": 0.86,
-      "precio_max": 0.86,
+      "precio_actual": 0.87,
+      "precio_max": 0.87,
       "fecha_entrada": "2026-12-14 06:15 UTC",
       "tema": null
     },
@@ -81,7 +81,7 @@
       "cantidad": 39.899521233159696,
       "precio_entrada": 0.76,
       "costo": 30.32363613720137,
-      "precio_actual": 0.75,
+      "precio_actual": 0.76,
       "precio_max": 0.76,
       "fecha_entrada": "2026-12-14 12:08 UTC",
       "tema": null
