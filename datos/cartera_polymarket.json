@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 309.89769,
+  "efectivo": 311.924456,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,7 +9,7 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.981,
+      "precio_actual": 0.98,
       "precio_max": 0.986,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.979,
+      "precio_actual": 0.98,
       "precio_max": 0.982,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -33,7 +33,7 @@
       "cantidad": 47.04659436339106,
       "precio_entrada": 0.71,
       "costo": 33.40308199800765,
-      "precio_actual": 0.86,
+      "precio_actual": 0.8200000000000001,
       "precio_max": 0.86,
       "fecha_entrada": "2026-12-10 14:13 UTC",
       "tema": null
@@ -45,8 +45,8 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.973,
-      "precio_max": 0.975,
+      "precio_actual": 0.982,
+      "precio_max": 0.982,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
     },
@@ -57,7 +57,7 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.78,
+      "precio_actual": 0.77,
       "precio_max": 0.8,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
@@ -69,21 +69,9 @@
       "cantidad": 39.26866243448214,
       "precio_entrada": 0.78,
       "costo": 30.629556698896067,
-      "precio_actual": 0.91,
-      "precio_max": 0.91,
+      "precio_actual": 0.9299999999999999,
+      "precio_max": 0.9299999999999999,
       "fecha_entrada": "2026-12-14 06:15 UTC",
-      "tema": null
-    },
-    "7277466": {
-      "id": "7277466",
-      "nombre": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
-      "lado": "NO",
-      "cantidad": 39.899521233159696,
-      "precio_entrada": 0.76,
-      "costo": 30.32363613720137,
-      "precio_actual": 0.85,
-      "precio_max": 0.86,
-      "fecha_entrada": "2026-12-14 12:08 UTC",
       "tema": null
     },
     "7277635": {
@@ -96,6 +84,18 @@
       "precio_actual": 0.9299999999999999,
       "precio_max": 0.9299999999999999,
       "fecha_entrada": "2026-12-14 14:16 UTC",
+      "tema": null
+    },
+    "2431412": {
+      "id": "2431412",
+      "nombre": "Will Google have the best AI model at the end of December 2026?",
+      "lado": "NO",
+      "cantidad": 36.106872369925696,
+      "precio_entrada": 0.85,
+      "costo": 30.69084151443684,
+      "precio_actual": 0.85,
+      "precio_max": 0.85,
+      "fecha_entrada": "2026-12-16 04:46 UTC",
       "tema": null
     }
   },
@@ -191,7 +191,8 @@
     "7276618": "2026-12-14T02:07:00.182032+00:00",
     "7494893": "2026-12-14T06:15:45.982860+00:00",
     "678414": "2026-12-14T12:08:46.468343+00:00",
-    "678416": "2026-12-14T14:16:57.918472+00:00"
+    "678416": "2026-12-14T14:16:57.918472+00:00",
+    "7277466": "2026-12-16T04:46:49.089893+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
