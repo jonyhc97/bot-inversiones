@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 330.799198,
+  "efectivo": 326.140078,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.99,
-      "precio_max": 0.99,
+      "precio_actual": 0.992,
+      "precio_max": 0.992,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.989,
-      "precio_max": 0.989,
+      "precio_actual": 0.99,
+      "precio_max": 0.99,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -33,7 +33,7 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.973,
+      "precio_actual": 0.974,
       "precio_max": 0.983,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
@@ -57,7 +57,7 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.954,
+      "precio_actual": 0.955,
       "precio_max": 0.968,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
@@ -69,22 +69,10 @@
       "cantidad": 36.106872369925696,
       "precio_entrada": 0.85,
       "costo": 30.69084151443684,
-      "precio_actual": 0.9,
+      "precio_actual": 0.89,
       "precio_max": 0.9,
       "fecha_entrada": "2026-12-16 04:46 UTC",
       "tema": null
-    },
-    "7612115": {
-      "id": "7612115",
-      "nombre": "Will Ethereum dip to $1,300 in December?",
-      "lado": "NO",
-      "cantidad": 50.371142484455525,
-      "precio_entrada": 0.62,
-      "costo": 31.230108340362428,
-      "precio_actual": 0.571,
-      "precio_max": 0.6719999999999999,
-      "fecha_entrada": "2026-12-17 16:40 UTC",
-      "tema": "Cripto"
     },
     "7704688": {
       "id": "7704688",
@@ -93,10 +81,22 @@
       "cantidad": 42.202849108597874,
       "precio_entrada": 0.74,
       "costo": 31.230108340362428,
-      "precio_actual": 0.71,
+      "precio_actual": 0.6699999999999999,
       "precio_max": 0.76,
       "fecha_entrada": "2026-12-17 16:40 UTC",
       "tema": "Cripto"
+    },
+    "2431414": {
+      "id": "2431414",
+      "nombre": "Will OpenAI have the best AI model at the end of December 2026?",
+      "lado": "YES",
+      "cantidad": 45.774650324223536,
+      "precio_entrada": 0.674,
+      "costo": 30.852114318526663,
+      "precio_actual": 0.674,
+      "precio_max": 0.674,
+      "fecha_entrada": "2026-12-18 08:26 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -193,7 +193,9 @@
     "678416": "2026-12-14T14:16:57.918472+00:00",
     "7277466": "2026-12-16T04:46:49.089893+00:00",
     "7277636": "2026-12-17T16:40:55.207518+00:00",
-    "7276617": "2026-12-17T16:40:55.345689+00:00"
+    "7276617": "2026-12-17T16:40:55.345689+00:00",
+    "7612115": "2026-12-18T08:26:38.611860+00:00",
+    "tema:Cripto": "2026-12-18T08:26:34.548253+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
