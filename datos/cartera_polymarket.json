@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.992,
-      "precio_max": 0.992,
+      "precio_actual": 0.994,
+      "precio_max": 0.994,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -33,7 +33,7 @@
       "cantidad": 41.24236500035291,
       "precio_entrada": 0.808,
       "costo": 33.323830920285154,
-      "precio_actual": 0.976,
+      "precio_actual": 0.979,
       "precio_max": 0.983,
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
@@ -57,8 +57,8 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.978,
-      "precio_max": 0.978,
+      "precio_actual": 0.981,
+      "precio_max": 0.981,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
     },
@@ -69,7 +69,7 @@
       "cantidad": 36.106872369925696,
       "precio_entrada": 0.85,
       "costo": 30.69084151443684,
-      "precio_actual": 0.962,
+      "precio_actual": 0.947,
       "precio_max": 0.962,
       "fecha_entrada": "2026-12-16 04:46 UTC",
       "tema": null
@@ -81,7 +81,7 @@
       "cantidad": 42.202849108597874,
       "precio_entrada": 0.74,
       "costo": 31.230108340362428,
-      "precio_actual": 0.86,
+      "precio_actual": 0.84,
       "precio_max": 0.86,
       "fecha_entrada": "2026-12-17 16:40 UTC",
       "tema": "Cripto"
@@ -93,8 +93,8 @@
       "cantidad": 45.774650324223536,
       "precio_entrada": 0.674,
       "costo": 30.852114318526663,
-      "precio_actual": 0.726,
-      "precio_max": 0.726,
+      "precio_actual": 0.755,
+      "precio_max": 0.755,
       "fecha_entrada": "2026-12-18 08:26 UTC",
       "tema": null
     }
