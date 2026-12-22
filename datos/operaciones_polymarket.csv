@@ -289,3 +289,7 @@
 2026-12-20 18:34 UTC,COMPRA,4412323,AI labs announce 2 Millennium solutions in 2026?,YES,43.912491,0.718,31.53,0.0,"Probabilidad subiendo: +57.8 pts en 24h, +60.8 pts en 7 dias"
 2026-12-21 15:44 UTC,VENTA,7704688,"Will Ethereum dip to $1,250 by December 31, 2026?",NO,42.202849,0.77,32.5,1.27,CAMBIO DE TENDENCIA
 2026-12-21 15:44 UTC,COMPRA,7819379,"Will Bitcoin reach $47,500 in December?",NO,79.749363,0.395,31.5,0.0,"Probabilidad bajando: -21.6 pts en 24h, -26.8 pts en 7 dias"
+2026-12-22 21:32 UTC,VENTA,4412323,AI labs announce 2 Millennium solutions in 2026?,YES,43.912491,0.806,35.39,3.86,CAMBIO DE TENDENCIA
+2026-12-22 21:32 UTC,VENTA,7819379,"Will Bitcoin reach $47,500 in December?",NO,79.749363,0.0,0.0,-31.5,STOP LOSS (-100.0%)
+2026-12-22 21:32 UTC,COMPRA,690683,"Will Variational launch a token by December 31, 2026?",NO,45.543152,0.66,30.06,0.0,"Probabilidad bajando: -8.6 pts en 24h, -17.3 pts en 7 dias"
+2026-12-22 21:32 UTC,COMPRA,2431414,Will OpenAI have the best AI model at the end of December 2026?,YES,41.574662,0.723,30.06,0.0,"Probabilidad subiendo: +11.2 pts en 24h, +11.9 pts en 7 dias"
