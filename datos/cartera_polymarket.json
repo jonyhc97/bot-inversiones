@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 304.34388,
+  "efectivo": 307.485293,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -21,7 +21,7 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.995,
+      "precio_actual": 0.996,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
@@ -62,18 +62,6 @@
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
     },
-    "2431412": {
-      "id": "2431412",
-      "nombre": "Will Google have the best AI model at the end of December 2026?",
-      "lado": "NO",
-      "cantidad": 36.106872369925696,
-      "precio_entrada": 0.85,
-      "costo": 30.69084151443684,
-      "precio_actual": 0.9390000000000001,
-      "precio_max": 0.962,
-      "fecha_entrada": "2026-12-16 04:46 UTC",
-      "tema": null
-    },
     "690683": {
       "id": "690683",
       "nombre": "Will Variational launch a token by December 31, 2026?",
@@ -81,7 +69,7 @@
       "cantidad": 45.54315248634717,
       "precio_entrada": 0.6599999999999999,
       "costo": 30.058480640989128,
-      "precio_actual": 0.6599999999999999,
+      "precio_actual": 0.642,
       "precio_max": 0.6599999999999999,
       "fecha_entrada": "2026-12-22 21:32 UTC",
       "tema": null
@@ -93,9 +81,21 @@
       "cantidad": 41.57466202073186,
       "precio_entrada": 0.723,
       "costo": 30.05848064098913,
-      "precio_actual": 0.723,
+      "precio_actual": 0.701,
       "precio_max": 0.723,
       "fecha_entrada": "2026-12-22 21:32 UTC",
+      "tema": null
+    },
+    "6328829": {
+      "id": "6328829",
+      "nombre": "Next Muse Spark (1.4+) released by December 31, 2026?",
+      "lado": "NO",
+      "cantidad": 52.51312715720616,
+      "precio_entrada": 0.5700000000000001,
+      "costo": 29.932482479607515,
+      "precio_actual": 0.5700000000000001,
+      "precio_max": 0.5700000000000001,
+      "fecha_entrada": "2026-12-23 02:33 UTC",
       "tema": null
     }
   },
@@ -195,7 +195,8 @@
     "7704688": "2026-12-21T15:44:09.884052+00:00",
     "4412323": "2026-12-22T21:32:50.305922+00:00",
     "7819379": "2026-12-22T21:32:50.335174+00:00",
-    "tema:Cripto": "2026-12-22T21:32:47.189104+00:00"
+    "tema:Cripto": "2026-12-22T21:32:47.189104+00:00",
+    "2431412": "2026-12-23T02:33:14.181860+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
