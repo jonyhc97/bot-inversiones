@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 307.485293,
+  "efectivo": 320.998627,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -45,8 +45,8 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.84,
-      "precio_max": 0.84,
+      "precio_actual": 0.87,
+      "precio_max": 0.87,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
     },
@@ -57,7 +57,7 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.995,
+      "precio_actual": 0.992,
       "precio_max": 0.995,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
@@ -69,8 +69,8 @@
       "cantidad": 45.54315248634717,
       "precio_entrada": 0.6599999999999999,
       "costo": 30.058480640989128,
-      "precio_actual": 0.683,
-      "precio_max": 0.683,
+      "precio_actual": 0.782,
+      "precio_max": 0.782,
       "fecha_entrada": "2026-12-22 21:32 UTC",
       "tema": null
     },
@@ -81,21 +81,21 @@
       "cantidad": 41.57466202073186,
       "precio_entrada": 0.723,
       "costo": 30.05848064098913,
-      "precio_actual": 0.723,
-      "precio_max": 0.723,
+      "precio_actual": 0.73,
+      "precio_max": 0.73,
       "fecha_entrada": "2026-12-22 21:32 UTC",
       "tema": null
     },
-    "6328829": {
-      "id": "6328829",
-      "nombre": "Next Muse Spark (1.4+) released by December 31, 2026?",
+    "7277467": {
+      "id": "7277467",
+      "nombre": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
       "lado": "NO",
-      "cantidad": 52.51312715720616,
-      "precio_entrada": 0.5700000000000001,
-      "costo": 29.932482479607515,
-      "precio_actual": 0.55,
-      "precio_max": 0.5700000000000001,
-      "fecha_entrada": "2026-12-23 02:33 UTC",
+      "cantidad": 43.83496412737262,
+      "precio_entrada": 0.71,
+      "costo": 31.12282453043456,
+      "precio_actual": 0.71,
+      "precio_max": 0.71,
+      "fecha_entrada": "2026-12-23 19:06 UTC",
       "tema": null
     }
   },
@@ -192,11 +192,11 @@
     "7277636": "2026-12-17T16:40:55.207518+00:00",
     "7276617": "2026-12-17T16:40:55.345689+00:00",
     "7612115": "2026-12-18T08:26:38.611860+00:00",
-    "7704688": "2026-12-21T15:44:09.884052+00:00",
     "4412323": "2026-12-22T21:32:50.305922+00:00",
     "7819379": "2026-12-22T21:32:50.335174+00:00",
     "tema:Cripto": "2026-12-22T21:32:47.189104+00:00",
-    "2431412": "2026-12-23T02:33:14.181860+00:00"
+    "2431412": "2026-12-23T02:33:14.181860+00:00",
+    "6328829": "2026-12-23T19:06:58.237909+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
