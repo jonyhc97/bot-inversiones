@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 318.574512,
+  "efectivo": 326.636033,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -45,8 +45,8 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.87,
-      "precio_max": 0.87,
+      "precio_actual": 0.88,
+      "precio_max": 0.88,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
     },
@@ -57,21 +57,9 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.996,
+      "precio_actual": 0.994,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-14 14:16 UTC",
-      "tema": null
-    },
-    "7277467": {
-      "id": "7277467",
-      "nombre": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-      "lado": "NO",
-      "cantidad": 43.83496412737262,
-      "precio_entrada": 0.71,
-      "costo": 31.12282453043456,
-      "precio_actual": 0.78,
-      "precio_max": 0.87,
-      "fecha_entrada": "2026-12-23 19:06 UTC",
       "tema": null
     },
     "1426259": {
@@ -81,7 +69,7 @@
       "cantidad": 43.61226554945256,
       "precio_entrada": 0.71,
       "costo": 30.964708540111317,
-      "precio_actual": 0.71,
+      "precio_actual": 0.62,
       "precio_max": 0.71,
       "fecha_entrada": "2026-12-25 06:23 UTC",
       "tema": null
@@ -93,9 +81,21 @@
       "cantidad": 52.931125709591996,
       "precio_entrada": 0.585,
       "costo": 30.964708540111317,
-      "precio_actual": 0.585,
+      "precio_actual": 0.557,
       "precio_max": 0.585,
       "fecha_entrada": "2026-12-25 06:23 UTC",
+      "tema": null
+    },
+    "7504242": {
+      "id": "7504242",
+      "nombre": "Next Grok Model (4.8+) released by December 31, 2026?",
+      "lado": "NO",
+      "cantidad": 44.85738636950545,
+      "precio_entrada": 0.69,
+      "costo": 30.951596594958758,
+      "precio_actual": 0.69,
+      "precio_max": 0.69,
+      "fecha_entrada": "2026-12-25 15:48 UTC",
       "tema": null
     }
   },
@@ -198,7 +198,8 @@
     "6328829": "2026-12-23T19:06:58.237909+00:00",
     "690683": "2026-12-24T00:29:18.129550+00:00",
     "2431414": "2026-12-25T06:23:28.109368+00:00",
-    "7276619": "2026-12-25T06:23:28.109526+00:00"
+    "7276619": "2026-12-25T06:23:28.109526+00:00",
+    "7277467": "2026-12-25T15:48:43.994688+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
