@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 315.861856,
+  "efectivo": 318.574512,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -9,8 +9,8 @@
       "cantidad": 50.84553848583338,
       "precio_entrada": 0.8,
       "costo": 40.67643078866671,
-      "precio_actual": 0.997,
-      "precio_max": 0.997,
+      "precio_actual": 0.998,
+      "precio_max": 0.998,
       "fecha_entrada": "2026-12-04 05:31 UTC",
       "tema": null
     },
@@ -62,18 +62,6 @@
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
     },
-    "2431414": {
-      "id": "2431414",
-      "nombre": "Will OpenAI have the best AI model at the end of December 2026?",
-      "lado": "YES",
-      "cantidad": 41.57466202073186,
-      "precio_entrada": 0.723,
-      "costo": 30.05848064098913,
-      "precio_actual": 0.831,
-      "precio_max": 0.831,
-      "fecha_entrada": "2026-12-22 21:32 UTC",
-      "tema": null
-    },
     "7277467": {
       "id": "7277467",
       "nombre": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
@@ -81,21 +69,33 @@
       "cantidad": 43.83496412737262,
       "precio_entrada": 0.71,
       "costo": 31.12282453043456,
-      "precio_actual": 0.8200000000000001,
+      "precio_actual": 0.78,
       "precio_max": 0.87,
       "fecha_entrada": "2026-12-23 19:06 UTC",
       "tema": null
     },
-    "7276619": {
-      "id": "7276619",
-      "nombre": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-      "lado": "NO",
-      "cantidad": 36.15532085856488,
-      "precio_entrada": 0.85,
-      "costo": 30.732022729780148,
-      "precio_actual": 0.83,
-      "precio_max": 0.89,
-      "fecha_entrada": "2026-12-24 00:29 UTC",
+    "1426259": {
+      "id": "1426259",
+      "nombre": "Will Export-control chip security become law this year?",
+      "lado": "YES",
+      "cantidad": 43.61226554945256,
+      "precio_entrada": 0.71,
+      "costo": 30.964708540111317,
+      "precio_actual": 0.71,
+      "precio_max": 0.71,
+      "fecha_entrada": "2026-12-25 06:23 UTC",
+      "tema": null
+    },
+    "1426260": {
+      "id": "1426260",
+      "nombre": "Will AI-chip export licensing become law this year?",
+      "lado": "YES",
+      "cantidad": 52.931125709591996,
+      "precio_entrada": 0.585,
+      "costo": 30.964708540111317,
+      "precio_actual": 0.585,
+      "precio_max": 0.585,
+      "fecha_entrada": "2026-12-25 06:23 UTC",
       "tema": null
     }
   },
@@ -196,7 +196,9 @@
     "tema:Cripto": "2026-12-22T21:32:47.189104+00:00",
     "2431412": "2026-12-23T02:33:14.181860+00:00",
     "6328829": "2026-12-23T19:06:58.237909+00:00",
-    "690683": "2026-12-24T00:29:18.129550+00:00"
+    "690683": "2026-12-24T00:29:18.129550+00:00",
+    "2431414": "2026-12-25T06:23:28.109368+00:00",
+    "7276619": "2026-12-25T06:23:28.109526+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
