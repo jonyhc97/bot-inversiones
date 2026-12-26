@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 326.636033,
+  "efectivo": 326.533531,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -57,21 +57,9 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.994,
+      "precio_actual": 0.986,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-14 14:16 UTC",
-      "tema": null
-    },
-    "1426259": {
-      "id": "1426259",
-      "nombre": "Will Export-control chip security become law this year?",
-      "lado": "YES",
-      "cantidad": 43.61226554945256,
-      "precio_entrada": 0.71,
-      "costo": 30.964708540111317,
-      "precio_actual": 0.71,
-      "precio_max": 0.71,
-      "fecha_entrada": "2026-12-25 06:23 UTC",
       "tema": null
     },
     "1426260": {
@@ -81,7 +69,7 @@
       "cantidad": 52.931125709591996,
       "precio_entrada": 0.585,
       "costo": 30.964708540111317,
-      "precio_actual": 0.6,
+      "precio_actual": 0.595,
       "precio_max": 0.6,
       "fecha_entrada": "2026-12-25 06:23 UTC",
       "tema": null
@@ -93,9 +81,21 @@
       "cantidad": 44.85738636950545,
       "precio_entrada": 0.69,
       "costo": 30.951596594958758,
-      "precio_actual": 0.75,
-      "precio_max": 0.75,
+      "precio_actual": 0.8,
+      "precio_max": 0.8,
       "fecha_entrada": "2026-12-25 15:48 UTC",
+      "tema": null
+    },
+    "6018065": {
+      "id": "6018065",
+      "nombre": "Houthis capture Taiz city by December 31?",
+      "lado": "YES",
+      "cantidad": 74.30031510346892,
+      "precio_entrada": 0.424,
+      "costo": 31.503333603870818,
+      "precio_actual": 0.424,
+      "precio_max": 0.424,
+      "fecha_entrada": "2026-12-26 11:04 UTC",
       "tema": null
     }
   },
@@ -199,7 +199,8 @@
     "690683": "2026-12-24T00:29:18.129550+00:00",
     "2431414": "2026-12-25T06:23:28.109368+00:00",
     "7276619": "2026-12-25T06:23:28.109526+00:00",
-    "7277467": "2026-12-25T15:48:43.994688+00:00"
+    "7277467": "2026-12-25T15:48:43.994688+00:00",
+    "1426259": "2026-12-26T11:04:30.355300+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
