@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 326.533531,
+  "efectivo": 360.729101,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -57,7 +57,7 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.986,
+      "precio_actual": 0.994,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
@@ -69,8 +69,8 @@
       "cantidad": 52.931125709591996,
       "precio_entrada": 0.585,
       "costo": 30.964708540111317,
-      "precio_actual": 0.595,
-      "precio_max": 0.6,
+      "precio_actual": 0.631,
+      "precio_max": 0.631,
       "fecha_entrada": "2026-12-25 06:23 UTC",
       "tema": null
     },
@@ -86,16 +86,16 @@
       "fecha_entrada": "2026-12-25 15:48 UTC",
       "tema": null
     },
-    "6018065": {
-      "id": "6018065",
-      "nombre": "Houthis capture Taiz city by December 31?",
-      "lado": "YES",
-      "cantidad": 74.30031510346892,
-      "precio_entrada": 0.424,
-      "costo": 31.503333603870818,
-      "precio_actual": 0.424,
-      "precio_max": 0.424,
-      "fecha_entrada": "2026-12-26 11:04 UTC",
+    "7362375": {
+      "id": "7362375",
+      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+      "lado": "NO",
+      "cantidad": 38.411168237208265,
+      "precio_entrada": 0.87,
+      "costo": 33.41771636637119,
+      "precio_actual": 0.87,
+      "precio_max": 0.87,
+      "fecha_entrada": "2026-12-26 17:44 UTC",
       "tema": null
     }
   },
@@ -200,7 +200,8 @@
     "2431414": "2026-12-25T06:23:28.109368+00:00",
     "7276619": "2026-12-25T06:23:28.109526+00:00",
     "7277467": "2026-12-25T15:48:43.994688+00:00",
-    "1426259": "2026-12-26T11:04:30.355300+00:00"
+    "1426259": "2026-12-26T11:04:30.355300+00:00",
+    "6018065": "2026-12-26T17:44:06.886825+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
