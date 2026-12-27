@@ -45,8 +45,8 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.89,
-      "precio_max": 0.89,
+      "precio_actual": 0.9,
+      "precio_max": 0.9,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
     },
@@ -81,7 +81,7 @@
       "cantidad": 43.5861897128577,
       "precio_entrada": 0.73,
       "costo": 31.81791849038612,
-      "precio_actual": 0.73,
+      "precio_actual": 0.71,
       "precio_max": 0.73,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
@@ -93,7 +93,7 @@
       "cantidad": 40.22492855927449,
       "precio_entrada": 0.791,
       "costo": 31.81791849038612,
-      "precio_actual": 0.791,
+      "precio_actual": 0.783,
       "precio_max": 0.791,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
