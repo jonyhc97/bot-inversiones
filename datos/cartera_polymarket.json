@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 335.448866,
+  "efectivo": 331.614604,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -21,8 +21,8 @@
       "cantidad": 44.91460053861637,
       "precio_entrada": 0.9,
       "costo": 40.42314048475473,
-      "precio_actual": 0.997,
-      "precio_max": 0.997,
+      "precio_actual": 0.998,
+      "precio_max": 0.998,
       "fecha_entrada": "2026-12-04 13:42 UTC",
       "tema": null
     },
@@ -45,8 +45,8 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.88,
-      "precio_max": 0.88,
+      "precio_actual": 0.89,
+      "precio_max": 0.89,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
     },
@@ -57,7 +57,7 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.995,
+      "precio_actual": 0.99,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
@@ -74,28 +74,28 @@
       "fecha_entrada": "2026-12-25 15:48 UTC",
       "tema": null
     },
-    "7362375": {
-      "id": "7362375",
-      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
-      "lado": "NO",
-      "cantidad": 38.411168237208265,
-      "precio_entrada": 0.87,
-      "costo": 33.41771636637119,
-      "precio_actual": 0.88,
-      "precio_max": 0.88,
-      "fecha_entrada": "2026-12-26 17:44 UTC",
+    "6999516": {
+      "id": "6999516",
+      "nombre": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "lado": "YES",
+      "cantidad": 43.5861897128577,
+      "precio_entrada": 0.73,
+      "costo": 31.81791849038612,
+      "precio_actual": 0.73,
+      "precio_max": 0.73,
+      "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     },
-    "7362379": {
-      "id": "7362379",
-      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+    "6999517": {
+      "id": "6999517",
+      "nombre": "Will 5 Jensen Huang affairs be reported by December 31?",
       "lado": "NO",
-      "cantidad": 46.533841559840226,
-      "precio_entrada": 0.69,
-      "costo": 32.10835067628975,
-      "precio_actual": 0.6599999999999999,
-      "precio_max": 0.69,
-      "fecha_entrada": "2026-12-26 22:00 UTC",
+      "cantidad": 40.22492855927449,
+      "precio_entrada": 0.791,
+      "costo": 31.81791849038612,
+      "precio_actual": 0.791,
+      "precio_max": 0.791,
+      "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     }
   },
@@ -160,7 +160,6 @@
     "2243499": "2026-12-06T17:07:51.477622+00:00",
     "2750302": "2026-12-06T19:17:25.590214+00:00",
     "2299954": "2026-12-06T19:17:25.633030+00:00",
-    "6999516": "2026-12-07T11:25:38.139567+00:00",
     "7107374": "2026-12-07T13:44:53.222972+00:00",
     "tema:Elecciones EE.UU.": "2026-12-07T13:44:50.049792+00:00",
     "7276616": "2026-12-07T17:23:08.047278+00:00",
@@ -202,7 +201,9 @@
     "7277467": "2026-12-25T15:48:43.994688+00:00",
     "1426259": "2026-12-26T11:04:30.355300+00:00",
     "6018065": "2026-12-26T17:44:06.886825+00:00",
-    "1426260": "2026-12-26T22:00:13.395418+00:00"
+    "1426260": "2026-12-26T22:00:13.395418+00:00",
+    "7362375": "2026-12-27T08:58:17.021414+00:00",
+    "7362379": "2026-12-27T08:58:17.021630+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
