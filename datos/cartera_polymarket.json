@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 331.614604,
+  "efectivo": 328.474224,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -62,18 +62,6 @@
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
     },
-    "7504242": {
-      "id": "7504242",
-      "nombre": "Next Grok Model (4.8+) released by December 31, 2026?",
-      "lado": "NO",
-      "cantidad": 44.85738636950545,
-      "precio_entrada": 0.69,
-      "costo": 30.951596594958758,
-      "precio_actual": 0.8,
-      "precio_max": 0.8,
-      "fecha_entrada": "2026-12-25 15:48 UTC",
-      "tema": null
-    },
     "6999516": {
       "id": "6999516",
       "nombre": "Will 4 Jensen Huang affairs be reported by December 31?",
@@ -93,9 +81,21 @@
       "cantidad": 40.22492855927449,
       "precio_entrada": 0.791,
       "costo": 31.81791849038612,
-      "precio_actual": 0.783,
+      "precio_actual": 0.785,
       "precio_max": 0.791,
       "fecha_entrada": "2026-12-27 08:58 UTC",
+      "tema": null
+    },
+    "7506658": {
+      "id": "7506658",
+      "nombre": "Will Sheikh Hasina return to Bangladesh by December 31?",
+      "lado": "YES",
+      "cantidad": 112.14476377305658,
+      "precio_entrada": 0.28,
+      "costo": 31.400533856455844,
+      "precio_actual": 0.28,
+      "precio_max": 0.28,
+      "fecha_entrada": "2026-12-27 22:26 UTC",
       "tema": null
     }
   },
@@ -203,7 +203,8 @@
     "6018065": "2026-12-26T17:44:06.886825+00:00",
     "1426260": "2026-12-26T22:00:13.395418+00:00",
     "7362375": "2026-12-27T08:58:17.021414+00:00",
-    "7362379": "2026-12-27T08:58:17.021630+00:00"
+    "7362379": "2026-12-27T08:58:17.021630+00:00",
+    "7504242": "2026-12-27T22:26:29.206916+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
