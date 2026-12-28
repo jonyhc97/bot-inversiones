@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 344.295361,
+  "efectivo": 345.968998,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -38,18 +38,6 @@
       "fecha_entrada": "2026-12-10 17:53 UTC",
       "tema": "Trump"
     },
-    "3215013": {
-      "id": "3215013",
-      "nombre": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "lado": "YES",
-      "cantidad": 39.113596183792346,
-      "precio_entrada": 0.78,
-      "costo": 30.50860502335803,
-      "precio_actual": 0.89,
-      "precio_max": 0.9,
-      "fecha_entrada": "2026-12-14 02:07 UTC",
-      "tema": "Tasas Fed"
-    },
     "7277635": {
       "id": "7277635",
       "nombre": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
@@ -69,8 +57,8 @@
       "cantidad": 43.5861897128577,
       "precio_entrada": 0.73,
       "costo": 31.81791849038612,
-      "precio_actual": 0.76,
-      "precio_max": 0.76,
+      "precio_actual": 0.77,
+      "precio_max": 0.77,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     },
@@ -81,8 +69,8 @@
       "cantidad": 40.22492855927449,
       "precio_entrada": 0.791,
       "costo": 31.81791849038612,
-      "precio_actual": 0.819,
-      "precio_max": 0.819,
+      "precio_actual": 0.837,
+      "precio_max": 0.837,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     },
@@ -93,10 +81,22 @@
       "cantidad": 92.57460512579314,
       "precio_entrada": 0.35,
       "costo": 32.4011117940276,
-      "precio_actual": 0.35,
+      "precio_actual": 0.33599999999999997,
       "precio_max": 0.35,
       "fecha_entrada": "2026-12-28 06:54 UTC",
       "tema": "Deportes"
+    },
+    "676992": {
+      "id": "676992",
+      "nombre": "Will Frank Ocean release a new song in 2026?",
+      "lado": "YES",
+      "cantidad": 56.76349390069508,
+      "precio_entrada": 0.57,
+      "costo": 32.35519152339619,
+      "precio_actual": 0.57,
+      "precio_max": 0.57,
+      "fecha_entrada": "2026-12-28 19:12 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -204,7 +204,8 @@
     "7362375": "2026-12-27T08:58:17.021414+00:00",
     "7362379": "2026-12-27T08:58:17.021630+00:00",
     "7504242": "2026-12-27T22:26:29.206916+00:00",
-    "7506658": "2026-12-28T06:54:25.645346+00:00"
+    "7506658": "2026-12-28T06:54:25.645346+00:00",
+    "3215013": "2026-12-28T19:12:41.112788+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
