@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 328.474224,
+  "efectivo": 344.295361,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -45,7 +45,7 @@
       "cantidad": 39.113596183792346,
       "precio_entrada": 0.78,
       "costo": 30.50860502335803,
-      "precio_actual": 0.9,
+      "precio_actual": 0.89,
       "precio_max": 0.9,
       "fecha_entrada": "2026-12-14 02:07 UTC",
       "tema": "Tasas Fed"
@@ -57,7 +57,7 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.99,
+      "precio_actual": 0.991,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
@@ -69,8 +69,8 @@
       "cantidad": 43.5861897128577,
       "precio_entrada": 0.73,
       "costo": 31.81791849038612,
-      "precio_actual": 0.71,
-      "precio_max": 0.73,
+      "precio_actual": 0.76,
+      "precio_max": 0.76,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     },
@@ -81,22 +81,22 @@
       "cantidad": 40.22492855927449,
       "precio_entrada": 0.791,
       "costo": 31.81791849038612,
-      "precio_actual": 0.785,
-      "precio_max": 0.791,
+      "precio_actual": 0.819,
+      "precio_max": 0.819,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     },
-    "7506658": {
-      "id": "7506658",
-      "nombre": "Will Sheikh Hasina return to Bangladesh by December 31?",
-      "lado": "YES",
-      "cantidad": 112.14476377305658,
-      "precio_entrada": 0.28,
-      "costo": 31.400533856455844,
-      "precio_actual": 0.28,
-      "precio_max": 0.28,
-      "fecha_entrada": "2026-12-27 22:26 UTC",
-      "tema": null
+    "1747735": {
+      "id": "1747735",
+      "nombre": "Will Brock Purdy win the 2026 NFL MVP?",
+      "lado": "NO",
+      "cantidad": 92.57460512579314,
+      "precio_entrada": 0.35,
+      "costo": 32.4011117940276,
+      "precio_actual": 0.35,
+      "precio_max": 0.35,
+      "fecha_entrada": "2026-12-28 06:54 UTC",
+      "tema": "Deportes"
     }
   },
   "vendidos": {
@@ -172,7 +172,6 @@
     "7277465": "2026-12-10T11:58:45.999849+00:00",
     "2363844": "2026-12-10T14:13:58.527777+00:00",
     "7483135": "2026-12-10T14:13:58.527954+00:00",
-    "tema:Deportes": "2026-12-12T07:59:31.798528+00:00",
     "7472925": "2026-12-10T23:40:23.456400+00:00",
     "691340": "2026-12-11T19:47:55.924108+00:00",
     "4338143": "2026-12-11T23:27:12.784683+00:00",
@@ -204,7 +203,8 @@
     "1426260": "2026-12-26T22:00:13.395418+00:00",
     "7362375": "2026-12-27T08:58:17.021414+00:00",
     "7362379": "2026-12-27T08:58:17.021630+00:00",
-    "7504242": "2026-12-27T22:26:29.206916+00:00"
+    "7504242": "2026-12-27T22:26:29.206916+00:00",
+    "7506658": "2026-12-28T06:54:25.645346+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
