@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 321.382921,
+  "efectivo": 319.804613,
   "posiciones": {
     "7277633": {
       "id": "7277633",
@@ -45,7 +45,7 @@
       "cantidad": 34.022646988891736,
       "precio_entrada": 0.89,
       "costo": 30.28015582011365,
-      "precio_actual": 0.987,
+      "precio_actual": 0.99,
       "precio_max": 0.996,
       "fecha_entrada": "2026-12-14 14:16 UTC",
       "tema": null
@@ -57,20 +57,8 @@
       "cantidad": 43.5861897128577,
       "precio_entrada": 0.73,
       "costo": 31.81791849038612,
-      "precio_actual": 0.75,
+      "precio_actual": 0.73,
       "precio_max": 0.79,
-      "fecha_entrada": "2026-12-27 08:58 UTC",
-      "tema": null
-    },
-    "6999517": {
-      "id": "6999517",
-      "nombre": "Will 5 Jensen Huang affairs be reported by December 31?",
-      "lado": "NO",
-      "cantidad": 40.22492855927449,
-      "precio_entrada": 0.791,
-      "costo": 31.81791849038612,
-      "precio_actual": 0.837,
-      "precio_max": 0.85,
       "fecha_entrada": "2026-12-27 08:58 UTC",
       "tema": null
     },
@@ -81,21 +69,33 @@
       "cantidad": 92.57460512579314,
       "precio_entrada": 0.35,
       "costo": 32.4011117940276,
-      "precio_actual": 0.33199999999999996,
+      "precio_actual": 0.349,
       "precio_max": 0.39,
       "fecha_entrada": "2026-12-28 06:54 UTC",
       "tema": "Deportes"
     },
-    "7362379": {
-      "id": "7362379",
-      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+    "7578195": {
+      "id": "7578195",
+      "nombre": "Next Grok Model (4.8+) released by January 15, 2027?",
       "lado": "NO",
-      "cantidad": 45.503908304233946,
-      "precio_entrada": 0.69,
-      "costo": 31.39769672992142,
-      "precio_actual": 0.6699999999999999,
-      "precio_max": 0.69,
-      "fecha_entrada": "2026-12-29 03:02 UTC",
+      "cantidad": 179.05102984397564,
+      "precio_entrada": 0.17200000000000004,
+      "costo": 30.79677713316382,
+      "precio_actual": 0.17200000000000004,
+      "precio_max": 0.17200000000000004,
+      "fecha_entrada": "2026-12-29 21:18 UTC",
+      "tema": null
+    },
+    "7277655": {
+      "id": "7277655",
+      "nombre": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+      "lado": "NO",
+      "cantidad": 38.98326219387825,
+      "precio_entrada": 0.79,
+      "costo": 30.79677713316382,
+      "precio_actual": 0.79,
+      "precio_max": 0.79,
+      "fecha_entrada": "2026-12-29 21:18 UTC",
       "tema": null
     }
   },
@@ -205,7 +205,9 @@
     "7504242": "2026-12-27T22:26:29.206916+00:00",
     "7506658": "2026-12-28T06:54:25.645346+00:00",
     "3215013": "2026-12-28T19:12:41.112788+00:00",
-    "676992": "2026-12-29T03:02:56.712306+00:00"
+    "676992": "2026-12-29T03:02:56.712306+00:00",
+    "6999517": "2026-12-29T21:18:23.623142+00:00",
+    "7362379": "2026-12-29T21:18:23.780499+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
