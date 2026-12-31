@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 358.83403,
+  "efectivo": 347.401271,
   "posiciones": {
     "7277655": {
       "id": "7277655",
@@ -9,22 +9,10 @@
       "cantidad": 38.98326219387825,
       "precio_entrada": 0.79,
       "costo": 30.79677713316382,
-      "precio_actual": 0.83,
+      "precio_actual": 0.84,
       "precio_max": 0.85,
       "fecha_entrada": "2026-12-29 21:18 UTC",
       "tema": null
-    },
-    "7703285": {
-      "id": "7703285",
-      "nombre": "Next Russia-Ukraine senior diplomatic meeting by January 31, 2027?",
-      "lado": "YES",
-      "cantidad": 40.18921214768043,
-      "precio_entrada": 0.75,
-      "costo": 30.141909110760324,
-      "precio_actual": 0.7,
-      "precio_max": 0.75,
-      "fecha_entrada": "2026-12-30 19:42 UTC",
-      "tema": "Guerra"
     },
     "7277657": {
       "id": "7277657",
@@ -33,33 +21,9 @@
       "cantidad": 71.76645026371504,
       "precio_entrada": 0.42000000000000004,
       "costo": 30.141909110760324,
-      "precio_actual": 0.43999999999999995,
-      "precio_max": 0.43999999999999995,
+      "precio_actual": 0.48,
+      "precio_max": 0.48,
       "fecha_entrada": "2026-12-30 19:42 UTC",
-      "tema": null
-    },
-    "7278008": {
-      "id": "7278008",
-      "nombre": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
-      "lado": "YES",
-      "cantidad": 45.66955925872776,
-      "precio_entrada": 0.66,
-      "costo": 30.141909110760324,
-      "precio_actual": 0.67,
-      "precio_max": 0.67,
-      "fecha_entrada": "2026-12-30 19:42 UTC",
-      "tema": null
-    },
-    "7362379": {
-      "id": "7362379",
-      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
-      "lado": "YES",
-      "cantidad": 59.00716039876362,
-      "precio_entrada": 0.51,
-      "costo": 30.093651803369443,
-      "precio_actual": 0.51,
-      "precio_max": 0.51,
-      "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
     },
     "7362380": {
@@ -69,7 +33,7 @@
       "cantidad": 37.90132468938217,
       "precio_entrada": 0.794,
       "costo": 30.093651803369443,
-      "precio_actual": 0.794,
+      "precio_actual": 0.719,
       "precio_max": 0.794,
       "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
@@ -81,22 +45,58 @@
       "cantidad": 35.82577595639221,
       "precio_entrada": 0.84,
       "costo": 30.09365180336945,
-      "precio_actual": 0.84,
-      "precio_max": 0.84,
+      "precio_actual": 0.86,
+      "precio_max": 0.86,
       "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
     },
-    "7278007": {
-      "id": "7278007",
-      "nombre": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "lado": "YES",
-      "cantidad": 57.872407314172015,
-      "precio_entrada": 0.52,
-      "costo": 30.09365180336945,
-      "precio_actual": 0.52,
-      "precio_max": 0.52,
-      "fecha_entrada": "2026-12-31 09:34 UTC",
+    "7277905": {
+      "id": "7277905",
+      "nombre": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
+      "lado": "NO",
+      "cantidad": 41.60707103242317,
+      "precio_entrada": 0.71,
+      "costo": 29.54102043302045,
+      "precio_actual": 0.71,
+      "precio_max": 0.71,
+      "fecha_entrada": "2026-12-31 17:57 UTC",
       "tema": null
+    },
+    "7277906": {
+      "id": "7277906",
+      "nombre": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
+      "lado": "NO",
+      "cantidad": 64.21960963700099,
+      "precio_entrada": 0.45999999999999996,
+      "costo": 29.54102043302045,
+      "precio_actual": 0.45999999999999996,
+      "precio_max": 0.45999999999999996,
+      "fecha_entrada": "2026-12-31 17:57 UTC",
+      "tema": null
+    },
+    "7277658": {
+      "id": "7277658",
+      "nombre": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
+      "lado": "NO",
+      "cantidad": 101.8655877000705,
+      "precio_entrada": 0.29000000000000004,
+      "costo": 29.54102043302045,
+      "precio_actual": 0.29000000000000004,
+      "precio_max": 0.29000000000000004,
+      "fecha_entrada": "2026-12-31 17:57 UTC",
+      "tema": null
+    },
+    "6322992": {
+      "id": "6322992",
+      "nombre": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+      "lado": "YES",
+      "cantidad": 42.81307309133399,
+      "precio_entrada": 0.69,
+      "costo": 29.54102043302045,
+      "precio_actual": 0.69,
+      "precio_max": 0.69,
+      "fecha_entrada": "2026-12-31 17:57 UTC",
+      "tema": "Tasas Fed"
     }
   },
   "vendidos": {
@@ -217,7 +217,12 @@
     "7277633": "2026-12-31T09:34:23.321062+00:00",
     "7277632": "2026-12-31T09:34:23.344238+00:00",
     "666596": "2026-12-31T09:34:23.373469+00:00",
-    "7277635": "2026-12-31T09:34:23.400649+00:00"
+    "7277635": "2026-12-31T09:34:23.400649+00:00",
+    "7703285": "2026-12-31T17:57:17.826438+00:00",
+    "tema:Guerra": "2026-12-31T17:57:14.745419+00:00",
+    "7278008": "2026-12-31T17:57:17.826660+00:00",
+    "7362379": "2026-12-31T17:57:17.826728+00:00",
+    "7278007": "2026-12-31T17:57:17.871954+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
