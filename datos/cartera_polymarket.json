@@ -1,55 +1,7 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 308.661627,
+  "efectivo": 358.83403,
   "posiciones": {
-    "7277633": {
-      "id": "7277633",
-      "nombre": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
-      "lado": "NO",
-      "cantidad": 50.84553848583338,
-      "precio_entrada": 0.8,
-      "costo": 40.67643078866671,
-      "precio_actual": 0.998,
-      "precio_max": 0.998,
-      "fecha_entrada": "2026-12-04 05:31 UTC",
-      "tema": null
-    },
-    "7277632": {
-      "id": "7277632",
-      "nombre": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
-      "lado": "NO",
-      "cantidad": 44.91460053861637,
-      "precio_entrada": 0.9,
-      "costo": 40.42314048475473,
-      "precio_actual": 0.998,
-      "precio_max": 0.998,
-      "fecha_entrada": "2026-12-04 13:42 UTC",
-      "tema": null
-    },
-    "666596": {
-      "id": "666596",
-      "nombre": "Will Trump meet with Mohammed bin Salman in 2026?",
-      "lado": "NO",
-      "cantidad": 41.24236500035291,
-      "precio_entrada": 0.808,
-      "costo": 33.323830920285154,
-      "precio_actual": 0.998,
-      "precio_max": 0.998,
-      "fecha_entrada": "2026-12-10 17:53 UTC",
-      "tema": "Trump"
-    },
-    "7277635": {
-      "id": "7277635",
-      "nombre": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-      "lado": "NO",
-      "cantidad": 34.022646988891736,
-      "precio_entrada": 0.89,
-      "costo": 30.28015582011365,
-      "precio_actual": 0.991,
-      "precio_max": 0.997,
-      "fecha_entrada": "2026-12-14 14:16 UTC",
-      "tema": null
-    },
     "7277655": {
       "id": "7277655",
       "nombre": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
@@ -69,7 +21,7 @@
       "cantidad": 40.18921214768043,
       "precio_entrada": 0.75,
       "costo": 30.141909110760324,
-      "precio_actual": 0.72,
+      "precio_actual": 0.7,
       "precio_max": 0.75,
       "fecha_entrada": "2026-12-30 19:42 UTC",
       "tema": "Guerra"
@@ -81,8 +33,8 @@
       "cantidad": 71.76645026371504,
       "precio_entrada": 0.42000000000000004,
       "costo": 30.141909110760324,
-      "precio_actual": 0.42000000000000004,
-      "precio_max": 0.42000000000000004,
+      "precio_actual": 0.43999999999999995,
+      "precio_max": 0.43999999999999995,
       "fecha_entrada": "2026-12-30 19:42 UTC",
       "tema": null
     },
@@ -96,6 +48,54 @@
       "precio_actual": 0.67,
       "precio_max": 0.67,
       "fecha_entrada": "2026-12-30 19:42 UTC",
+      "tema": null
+    },
+    "7362379": {
+      "id": "7362379",
+      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+      "lado": "YES",
+      "cantidad": 59.00716039876362,
+      "precio_entrada": 0.51,
+      "costo": 30.093651803369443,
+      "precio_actual": 0.51,
+      "precio_max": 0.51,
+      "fecha_entrada": "2026-12-31 09:34 UTC",
+      "tema": null
+    },
+    "7362380": {
+      "id": "7362380",
+      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
+      "lado": "YES",
+      "cantidad": 37.90132468938217,
+      "precio_entrada": 0.794,
+      "costo": 30.093651803369443,
+      "precio_actual": 0.794,
+      "precio_max": 0.794,
+      "fecha_entrada": "2026-12-31 09:34 UTC",
+      "tema": null
+    },
+    "7277904": {
+      "id": "7277904",
+      "nombre": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+      "lado": "NO",
+      "cantidad": 35.82577595639221,
+      "precio_entrada": 0.84,
+      "costo": 30.09365180336945,
+      "precio_actual": 0.84,
+      "precio_max": 0.84,
+      "fecha_entrada": "2026-12-31 09:34 UTC",
+      "tema": null
+    },
+    "7278007": {
+      "id": "7278007",
+      "nombre": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+      "lado": "YES",
+      "cantidad": 57.872407314172015,
+      "precio_entrada": 0.52,
+      "costo": 30.09365180336945,
+      "precio_actual": 0.52,
+      "precio_max": 0.52,
+      "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
     }
   },
@@ -206,7 +206,6 @@
     "3215013": "2026-12-28T19:12:41.112788+00:00",
     "676992": "2026-12-29T03:02:56.712306+00:00",
     "6999517": "2026-12-29T21:18:23.623142+00:00",
-    "7362379": "2026-12-29T21:18:23.780499+00:00",
     "6999516": "2026-12-30T02:46:21.155659+00:00",
     "1747735": "2026-12-30T02:46:21.274047+00:00",
     "tema:Deportes": "2026-12-30T02:46:17.918380+00:00",
@@ -214,7 +213,11 @@
     "7278018": "2026-12-30T19:42:15.861629+00:00",
     "7745901": "2026-12-30T19:42:15.861792+00:00",
     "tema:Medio Oriente": "2026-12-30T19:42:12.179512+00:00",
-    "7488576": "2026-12-30T19:42:15.861859+00:00"
+    "7488576": "2026-12-30T19:42:15.861859+00:00",
+    "7277633": "2026-12-31T09:34:23.321062+00:00",
+    "7277632": "2026-12-31T09:34:23.344238+00:00",
+    "666596": "2026-12-31T09:34:23.373469+00:00",
+    "7277635": "2026-12-31T09:34:23.400649+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
