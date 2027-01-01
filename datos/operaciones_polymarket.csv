@@ -357,3 +357,9 @@
 2026-12-31 17:57 UTC,COMPRA,6322992,Will the Fed increase interest rates by 25 bps after the March 2027 meeting?,YES,42.813073,0.69,29.54,0.0,"Probabilidad subiendo: +5.5 pts en 24h, +5.5 pts en 7 dias"
 2027-01-01 07:11 UTC,VENTA,7362380,Will the average Ornn H200 rental price in January 2027 be above $4.50?,YES,37.901325,0.677,25.66,-4.43,CAMBIO DE TENDENCIA
 2027-01-01 07:11 UTC,COMPRA,7278006,Will the average Ornn H100 rental price in January 2027 be above $2.80?,NO,36.446694,0.82,29.89,0.0,"Probabilidad bajando: -16.5 pts en 24h, -13.5 pts en 7 dias"
+2027-01-01 16:47 UTC,VENTA,7277657,Will the average Ornn B300 rental price in January 2027 be above $9.50?,NO,71.76645,0.39,27.99,-2.15,CAMBIO DE TENDENCIA
+2027-01-01 16:47 UTC,VENTA,7277906,Will the average Ornn B200 rental price in January 2027 be above $7.50?,NO,64.21961,0.41,26.33,-3.21,CAMBIO DE TENDENCIA
+2027-01-01 16:47 UTC,VENTA,7277658,Will the average Ornn B300 rental price in January 2027 be above $9.00?,NO,101.865588,0.19,19.35,-10.19,STOP LOSS (-34.5%)
+2027-01-01 16:47 UTC,COMPRA,7720592,"Cho Jung-tai announced resignation or removal by March 31, 2027?",NO,38.87504,0.73,28.38,0.0,"Probabilidad bajando: -13.0 pts en 24h, -19.0 pts en 7 dias"
+2027-01-01 16:47 UTC,COMPRA,6322991,Will there be no change in Fed interest rates after the March 2027 meeting?,NO,37.340499,0.76,28.38,0.0,"Probabilidad bajando: -5.0 pts en 24h, -9.5 pts en 7 dias"
+2027-01-01 16:47 UTC,COMPRA,7278026,Will the average Ornn H100 rental price in March 2027 be above $3.00?,NO,38.349701,0.74,28.38,0.0,"Probabilidad bajando: -5.5 pts en 24h, -5.5 pts en 7 dias"
