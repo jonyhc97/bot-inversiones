@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 347.401271,
+  "efectivo": 343.174178,
   "posiciones": {
     "7277655": {
       "id": "7277655",
@@ -9,8 +9,8 @@
       "cantidad": 38.98326219387825,
       "precio_entrada": 0.79,
       "costo": 30.79677713316382,
-      "precio_actual": 0.84,
-      "precio_max": 0.85,
+      "precio_actual": 0.9,
+      "precio_max": 0.9,
       "fecha_entrada": "2026-12-29 21:18 UTC",
       "tema": null
     },
@@ -21,21 +21,9 @@
       "cantidad": 71.76645026371504,
       "precio_entrada": 0.42000000000000004,
       "costo": 30.141909110760324,
-      "precio_actual": 0.5,
-      "precio_max": 0.5,
+      "precio_actual": 0.51,
+      "precio_max": 0.51,
       "fecha_entrada": "2026-12-30 19:42 UTC",
-      "tema": null
-    },
-    "7362380": {
-      "id": "7362380",
-      "nombre": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
-      "lado": "YES",
-      "cantidad": 37.90132468938217,
-      "precio_entrada": 0.794,
-      "costo": 30.093651803369443,
-      "precio_actual": 0.734,
-      "precio_max": 0.794,
-      "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
     },
     "7277904": {
@@ -45,8 +33,8 @@
       "cantidad": 35.82577595639221,
       "precio_entrada": 0.84,
       "costo": 30.09365180336945,
-      "precio_actual": 0.86,
-      "precio_max": 0.86,
+      "precio_actual": 0.9,
+      "precio_max": 0.9,
       "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
     },
@@ -57,8 +45,8 @@
       "cantidad": 41.60707103242317,
       "precio_entrada": 0.71,
       "costo": 29.54102043302045,
-      "precio_actual": 0.72,
-      "precio_max": 0.72,
+      "precio_actual": 0.75,
+      "precio_max": 0.75,
       "fecha_entrada": "2026-12-31 17:57 UTC",
       "tema": null
     },
@@ -69,8 +57,8 @@
       "cantidad": 64.21960963700099,
       "precio_entrada": 0.45999999999999996,
       "costo": 29.54102043302045,
-      "precio_actual": 0.44999999999999996,
-      "precio_max": 0.45999999999999996,
+      "precio_actual": 0.47,
+      "precio_max": 0.47,
       "fecha_entrada": "2026-12-31 17:57 UTC",
       "tema": null
     },
@@ -81,7 +69,7 @@
       "cantidad": 101.8655877000705,
       "precio_entrada": 0.29000000000000004,
       "costo": 29.54102043302045,
-      "precio_actual": 0.29000000000000004,
+      "precio_actual": 0.28,
       "precio_max": 0.29000000000000004,
       "fecha_entrada": "2026-12-31 17:57 UTC",
       "tema": null
@@ -93,10 +81,22 @@
       "cantidad": 42.81307309133399,
       "precio_entrada": 0.69,
       "costo": 29.54102043302045,
-      "precio_actual": 0.73,
+      "precio_actual": 0.72,
       "precio_max": 0.73,
       "fecha_entrada": "2026-12-31 17:57 UTC",
       "tema": "Tasas Fed"
+    },
+    "7278006": {
+      "id": "7278006",
+      "nombre": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+      "lado": "NO",
+      "cantidad": 36.446694437191326,
+      "precio_entrada": 0.8200000000000001,
+      "costo": 29.886289438496892,
+      "precio_actual": 0.8200000000000001,
+      "precio_max": 0.8200000000000001,
+      "fecha_entrada": "2027-01-01 07:11 UTC",
+      "tema": null
     }
   },
   "vendidos": {
@@ -222,7 +222,8 @@
     "tema:Guerra": "2026-12-31T17:57:14.745419+00:00",
     "7278008": "2026-12-31T17:57:17.826660+00:00",
     "7362379": "2026-12-31T17:57:17.826728+00:00",
-    "7278007": "2026-12-31T17:57:17.871954+00:00"
+    "7278007": "2026-12-31T17:57:17.871954+00:00",
+    "7362380": "2027-01-01T07:11:45.440745+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
