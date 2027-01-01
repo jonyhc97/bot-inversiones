@@ -363,3 +363,5 @@
 2027-01-01 16:47 UTC,COMPRA,7720592,"Cho Jung-tai announced resignation or removal by March 31, 2027?",NO,38.87504,0.73,28.38,0.0,"Probabilidad bajando: -13.0 pts en 24h, -19.0 pts en 7 dias"
 2027-01-01 16:47 UTC,COMPRA,6322991,Will there be no change in Fed interest rates after the March 2027 meeting?,NO,37.340499,0.76,28.38,0.0,"Probabilidad bajando: -5.0 pts en 24h, -9.5 pts en 7 dias"
 2027-01-01 16:47 UTC,COMPRA,7278026,Will the average Ornn H100 rental price in March 2027 be above $3.00?,NO,38.349701,0.74,28.38,0.0,"Probabilidad bajando: -5.5 pts en 24h, -5.5 pts en 7 dias"
+2027-01-01 23:49 UTC,VENTA,6322992,Will the Fed increase interest rates by 25 bps after the March 2027 meeting?,YES,42.813073,0.7,29.97,0.43,CAMBIO DE TENDENCIA
+2027-01-01 23:49 UTC,COMPRA,5426238,"Will Crude Oil reach a new all-time high by March 31, 2027?",YES,149.286566,0.19,28.36,0.0,"Probabilidad subiendo: +11.5 pts en 24h, +13.5 pts en 7 dias"

@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 331.711259,
+  "efectivo": 333.315963,
   "posiciones": {
     "7277655": {
       "id": "7277655",
@@ -9,7 +9,7 @@
       "cantidad": 38.98326219387825,
       "precio_entrada": 0.79,
       "costo": 30.79677713316382,
-      "precio_actual": 0.83,
+      "precio_actual": 0.86,
       "precio_max": 0.9,
       "fecha_entrada": "2026-12-29 21:18 UTC",
       "tema": null
@@ -33,22 +33,10 @@
       "cantidad": 41.60707103242317,
       "precio_entrada": 0.71,
       "costo": 29.54102043302045,
-      "precio_actual": 0.71,
+      "precio_actual": 0.74,
       "precio_max": 0.75,
       "fecha_entrada": "2026-12-31 17:57 UTC",
       "tema": null
-    },
-    "6322992": {
-      "id": "6322992",
-      "nombre": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-      "lado": "YES",
-      "cantidad": 42.81307309133399,
-      "precio_entrada": 0.69,
-      "costo": 29.54102043302045,
-      "precio_actual": 0.7,
-      "precio_max": 0.73,
-      "fecha_entrada": "2026-12-31 17:57 UTC",
-      "tema": "Tasas Fed"
     },
     "7278006": {
       "id": "7278006",
@@ -57,7 +45,7 @@
       "cantidad": 36.446694437191326,
       "precio_entrada": 0.8200000000000001,
       "costo": 29.886289438496892,
-      "precio_actual": 0.75,
+      "precio_actual": 0.76,
       "precio_max": 0.8200000000000001,
       "fecha_entrada": "2027-01-01 07:11 UTC",
       "tema": null
@@ -69,7 +57,7 @@
       "cantidad": 38.87503959619346,
       "precio_entrada": 0.73,
       "costo": 28.378778905221225,
-      "precio_actual": 0.73,
+      "precio_actual": 0.69,
       "precio_max": 0.73,
       "fecha_entrada": "2027-01-01 16:47 UTC",
       "tema": null
@@ -81,7 +69,7 @@
       "cantidad": 37.34049855950161,
       "precio_entrada": 0.76,
       "costo": 28.378778905221225,
-      "precio_actual": 0.76,
+      "precio_actual": 0.74,
       "precio_max": 0.76,
       "fecha_entrada": "2027-01-01 16:47 UTC",
       "tema": "Tasas Fed"
@@ -93,9 +81,21 @@
       "cantidad": 38.34970122327193,
       "precio_entrada": 0.74,
       "costo": 28.378778905221225,
-      "precio_actual": 0.74,
+      "precio_actual": 0.72,
       "precio_max": 0.74,
       "fecha_entrada": "2027-01-01 16:47 UTC",
+      "tema": null
+    },
+    "5426238": {
+      "id": "5426238",
+      "nombre": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+      "lado": "YES",
+      "cantidad": 149.28656578018771,
+      "precio_entrada": 0.19,
+      "costo": 28.364447498235666,
+      "precio_actual": 0.19,
+      "precio_max": 0.19,
+      "fecha_entrada": "2027-01-01 23:49 UTC",
       "tema": null
     }
   },
@@ -226,7 +226,8 @@
     "7362380": "2027-01-01T07:11:45.440745+00:00",
     "7277657": "2027-01-01T16:47:43.996274+00:00",
     "7277906": "2027-01-01T16:47:43.996485+00:00",
-    "7277658": "2027-01-01T16:47:43.996545+00:00"
+    "7277658": "2027-01-01T16:47:43.996545+00:00",
+    "6322992": "2027-01-01T23:49:54.300834+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
