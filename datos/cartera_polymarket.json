@@ -1,6 +1,6 @@
 {
   "capital_inicial": 1000.0,
-  "efectivo": 333.315963,
+  "efectivo": 316.372364,
   "posiciones": {
     "7277655": {
       "id": "7277655",
@@ -9,7 +9,7 @@
       "cantidad": 38.98326219387825,
       "precio_entrada": 0.79,
       "costo": 30.79677713316382,
-      "precio_actual": 0.86,
+      "precio_actual": 0.89,
       "precio_max": 0.9,
       "fecha_entrada": "2026-12-29 21:18 UTC",
       "tema": null
@@ -21,8 +21,8 @@
       "cantidad": 35.82577595639221,
       "precio_entrada": 0.84,
       "costo": 30.09365180336945,
-      "precio_actual": 0.88,
-      "precio_max": 0.9,
+      "precio_actual": 0.91,
+      "precio_max": 0.91,
       "fecha_entrada": "2026-12-31 09:34 UTC",
       "tema": null
     },
@@ -33,33 +33,9 @@
       "cantidad": 41.60707103242317,
       "precio_entrada": 0.71,
       "costo": 29.54102043302045,
-      "precio_actual": 0.74,
-      "precio_max": 0.75,
+      "precio_actual": 0.79,
+      "precio_max": 0.79,
       "fecha_entrada": "2026-12-31 17:57 UTC",
-      "tema": null
-    },
-    "7278006": {
-      "id": "7278006",
-      "nombre": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-      "lado": "NO",
-      "cantidad": 36.446694437191326,
-      "precio_entrada": 0.8200000000000001,
-      "costo": 29.886289438496892,
-      "precio_actual": 0.76,
-      "precio_max": 0.8200000000000001,
-      "fecha_entrada": "2027-01-01 07:11 UTC",
-      "tema": null
-    },
-    "7720592": {
-      "id": "7720592",
-      "nombre": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
-      "lado": "NO",
-      "cantidad": 38.87503959619346,
-      "precio_entrada": 0.73,
-      "costo": 28.378778905221225,
-      "precio_actual": 0.69,
-      "precio_max": 0.73,
-      "fecha_entrada": "2027-01-01 16:47 UTC",
       "tema": null
     },
     "6322991": {
@@ -81,21 +57,45 @@
       "cantidad": 38.34970122327193,
       "precio_entrada": 0.74,
       "costo": 28.378778905221225,
-      "precio_actual": 0.72,
+      "precio_actual": 0.73,
       "precio_max": 0.74,
       "fecha_entrada": "2027-01-01 16:47 UTC",
       "tema": null
     },
-    "5426238": {
-      "id": "5426238",
-      "nombre": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+    "7398143": {
+      "id": "7398143",
+      "nombre": "Houthis capture Taiz city by January 31, 2027?",
+      "lado": "NO",
+      "cantidad": 46.290760866160056,
+      "precio_entrada": 0.6,
+      "costo": 27.77445651969603,
+      "precio_actual": 0.6,
+      "precio_max": 0.6,
+      "fecha_entrada": "2027-01-02 06:43 UTC",
+      "tema": null
+    },
+    "7849900": {
+      "id": "7849900",
+      "nombre": "Will Trump be impeached by March 31, 2027?",
       "lado": "YES",
-      "cantidad": 149.28656578018771,
-      "precio_entrada": 0.19,
-      "costo": 28.364447498235666,
-      "precio_actual": 0.19,
-      "precio_max": 0.19,
-      "fecha_entrada": "2027-01-01 23:49 UTC",
+      "cantidad": 69.43614129924008,
+      "precio_entrada": 0.4,
+      "costo": 27.77445651969603,
+      "precio_actual": 0.4,
+      "precio_max": 0.4,
+      "fecha_entrada": "2027-01-02 06:43 UTC",
+      "tema": "Trump"
+    },
+    "7277907": {
+      "id": "7277907",
+      "nombre": "Will the average Ornn B200 rental price in January 2027 be above $7.00?",
+      "lado": "NO",
+      "cantidad": 106.82483276806164,
+      "precio_entrada": 0.26,
+      "costo": 27.774456519696027,
+      "precio_actual": 0.26,
+      "precio_max": 0.26,
+      "fecha_entrada": "2027-01-02 06:43 UTC",
       "tema": null
     }
   },
@@ -227,7 +227,10 @@
     "7277657": "2027-01-01T16:47:43.996274+00:00",
     "7277906": "2027-01-01T16:47:43.996485+00:00",
     "7277658": "2027-01-01T16:47:43.996545+00:00",
-    "6322992": "2027-01-01T23:49:54.300834+00:00"
+    "6322992": "2027-01-01T23:49:54.300834+00:00",
+    "7278006": "2027-01-02T06:43:01.042308+00:00",
+    "7720592": "2027-01-02T06:43:01.042513+00:00",
+    "5426238": "2027-01-02T06:43:01.151429+00:00"
   },
   "creada": "2026-11-15 06:45 UTC"
 }
